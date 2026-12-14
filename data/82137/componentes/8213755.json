@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.42440.6145",
+  "idEngPro": "",
+  "codificacao": "8213755",
+  "nome": "Plastisol Ponterias - 82137",
+  "fabrica": "7501",
+  "eventos": "0, A",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.33092.10754",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.58472.30697",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.20004.41356",
+      "idEngPro": "",
+      "descricao": "Fabrica��o de etiqueta ",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    }
+  ]
+}

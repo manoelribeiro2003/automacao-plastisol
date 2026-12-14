@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.40888.12428",
+  "idEngPro": "",
+  "codificacao": "1189155",
+  "nome": "Plastisol Ponteiras - 11891",
+  "fabrica": "7501",
+  "eventos": "0",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.43328.8854",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.15912.32547",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.26616.3294",
+      "idEngPro": "",
+      "descricao": "Fabric�o de etiqueta - Exist. 82137",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "id": "52860.7714.27512.63146",
+  "idEngPro": "",
+  "codificacao": "5401555",
+  "nome": "Plastisol Ponteiras Tira 04 de Fechamento (Cart A+B+C)- 54015",
+  "fabrica": "7501",
+  "eventos": "0, A, B, C",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.44284.26100",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.47124.32774",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.3936.45901",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.23372.24074",
+          "nome": "C"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.17116.36523",
+      "idEngPro": "",
+      "descricao": "Fabrica��o de etiqueta (Ex. 11725)",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": [
+        {
+          "id": "52860.7714.47124.32774",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.3936.45901",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.23372.24074",
+          "nome": "C"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.53876.56357",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.47124.32774",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.3936.45901",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.23372.24074",
+          "nome": "C"
+        }
+      ]
+    }
+  ]
+}

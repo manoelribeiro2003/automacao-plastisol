@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.64944.22356",
+  "idEngPro": "",
+  "codificacao": "1116255",
+  "nome": "Plastisol Ponterias  - 11162 - Cartela B/Cart. C",
+  "fabrica": "7501",
+  "eventos": "0, A, C",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.36728.57147",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.4544.26571",
+      "idEngPro": "",
+      "descricao": "Fabric�o de etiqueta - Exist. 82137",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.12256.64650",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    }
+  ]
+}

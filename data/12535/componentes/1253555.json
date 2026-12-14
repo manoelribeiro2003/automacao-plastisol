@@ -1,0 +1,76 @@
+{
+  "id": "52860.7714.2976.10050",
+  "idEngPro": "",
+  "codificacao": "1253555",
+  "nome": "Plastisol Ponteiras (Partic - exist 11327 - 83727) - 12535",
+  "fabrica": "7501",
+  "eventos": "0, A, B",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.39552.55620",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.31072.23158",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.13101.5131",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.2952.12095",
+          "nome": "B"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.53268.2581",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.31072.23158",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.13101.5131",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.2952.12095",
+          "nome": "B"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.16692.48600",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta - Exist. 11724",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": [
+        {
+          "id": "52860.7714.31072.23158",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.13101.5131",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.2952.12095",
+          "nome": "B"
+        }
+      ]
+    }
+  ]
+}

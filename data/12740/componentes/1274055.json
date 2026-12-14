@@ -1,0 +1,52 @@
+{
+  "id": "52860.7714.58992.47152",
+  "idEngPro": "",
+  "codificacao": "1274055",
+  "nome": "Plastisol Ponteiras (Partic - exist 11327) - 12740",
+  "fabrica": "7501",
+  "eventos": "0",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.36676.25975",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta - Exist. 11724",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": [
+        {
+          "id": "52860.7714.58760.17967",
+          "nome": "0"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.14360.63563",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.58760.17967",
+          "nome": "0"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.29708.54878",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.58760.17967",
+          "nome": "0"
+        }
+      ]
+    }
+  ]
+}

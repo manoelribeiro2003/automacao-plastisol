@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.4944.63183",
+  "idEngPro": "",
+  "codificacao": "8372755",
+  "nome": "Plastisol Ponteiras - 83727",
+  "fabrica": "7501",
+  "eventos": "0",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.49712.60342",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.6560.54455",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta - Exist. 11724",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.28944.36415",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    }
+  ]
+}

@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "52860.7714.16612.59812",
+    "idEngPro": "",
+    "codigo": "12105",
+    "descricao": "RIDER NX PAPETE FEAT",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "08/2022",
+    "dataUltimaAlteracao": "29/05/2026 10:51:00",
+    "componentes": [
+      {
+        "id": "52860.7714.25940.54687",
+        "idEngPro": "",
+        "codificacao": "12105",
+        "nome": "Produto Pronto - 12105",
+        "fabrica": "7506",
+        "eventos": "0",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.62412.8420",
+            "idEngPro": "",
+            "codificacao": "1210586",
+            "nome": "Sola Injetada  - 12105",
+            "fabrica": "7506",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.48264.15222",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola (IP - 11321)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.23936.37150",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.48728.20662",
+            "idEngPro": "",
+            "codificacao": "1210512",
+            "nome": "Palmilha em PU 3DB Injetada  - 12105",
+            "fabrica": "1014",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.55544.8017",
+                "idEngPro": "",
+                "codificacao": "1210560",
+                "nome": "Laminado Recortado  - 12105",
+                "fabrica": "1015",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.54024.16052",
+                    "idEngPro": "",
+                    "codificacao": "1210588",
+                    "nome": "Serigrafia do Laminado da Palmilha PU - 12105",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.47872.23288",
+                        "idEngPro": "",
+                        "descricao": "Ser.lam.palm (42-45) 3T",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.55032.63324",
+                        "idEngPro": "",
+                        "descricao": "Ser.lam.palm (33/4 ao 41) 3T",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.3712.58692",
+                        "idEngPro": "",
+                        "descricao": "Acondicionar l�minas (42 ao 45)",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.30128.11107",
+                        "idEngPro": "",
+                        "descricao": "Acondicionar l�minas(33/4 ao 41)",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.42016.926",
+                    "idEngPro": "",
+                    "descricao": "Recorte plc laminado(39 ao 45) E",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.51129.2493",
+                    "idEngPro": "",
+                    "descricao": "Recorte plc laminado(39 ao 45) D",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.58768.51008",
+                    "idEngPro": "",
+                    "descricao": "Recorte plc lami (33/4 ao 37/8)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.54896.8018",
+                "idEngPro": "",
+                "descricao": "Recebimento/armazenamento",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.13752.43232",
+                "idEngPro": "",
+                "descricao": "Inje��o da palmilha",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.7824.12486",
+            "idEngPro": "",
+            "codificacao": "1210555",
+            "nome": "Etiqueta Plastisol Dir e Esq - 12105",
+            "fabrica": "7501",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.56480.37230",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.3108.55038",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.15272.59188",
+                "idEngPro": "",
+                "descricao": "Fabrica��o de etiqueta 0005",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.56248.18838",
+            "idEngPro": "",
+            "codificacao": "1210501",
+            "nome": "Cabedal Costurado (3� Etapa) - 12105",
+            "fabrica": "7505",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.49448.24583",
+                "idEngPro": "",
+                "codificacao": "1210563",
+                "nome": "Refor�o cabe 01 ext - 12105",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.9677.3949",
+                    "idEngPro": "",
+                    "codificacao": "1210564",
+                    "nome": "Aplica��o de cola no refor�o cab 01 ext - 12105",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.53008.27911",
+                        "idEngPro": "",
+                        "descricao": "Refor�o com cola em metros",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.53028.30267",
+                    "idEngPro": "",
+                    "descricao": "Corte fio ref cab 01 ext(Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.112.62064",
+                "idEngPro": "",
+                "codificacao": "1210522",
+                "nome": "Passante injetado - 12105",
+                "fabrica": "7503",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.36488.11528",
+                    "idEngPro": "",
+                    "descricao": "Inje��o do passante",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.46208.54523",
+                    "idEngPro": "",
+                    "descricao": "Expedi��o",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.8580.11205",
+                    "idEngPro": "",
+                    "descricao": "Recebimento/Armazenagem",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.39328.63051",
+                "idEngPro": "",
+                "codificacao": "1210504",
+                "nome": "Cabedal Interno Cost  (2� Etapa) - 12105",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.24557.1911",
+                    "idEngPro": "",
+                    "codificacao": "1210505",
+                    "nome": "Cabedal Costurado - 12105",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.45016.42934",
+                        "idEngPro": "",
+                        "codificacao": "1210567",
+                        "nome": "Refor�o cabe 02 ext  - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.26960.57605",
+                            "idEngPro": "",
+                            "codificacao": "1210566",
+                            "nome": "Aplica��o de cola no refor�o cabe 02 ext - 12105",
+                            "fabrica": "7505",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.37292.36754",
+                                "idEngPro": "",
+                                "descricao": "Refor�o com cola em metros",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.63728.63659",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio ref cab02ext (Atom)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.15368.38671",
+                        "idEngPro": "",
+                        "codificacao": "1178099",
+                        "nome": "Impregna��o Filme c/ o Tecido + EVA  - 12105",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.19992.28080",
+                            "idEngPro": "",
+                            "codificacao": "1210590",
+                            "nome": "Placa rachada cabedal ext - 12105",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.52024.40478",
+                                "idEngPro": "",
+                                "descricao": "Requadramento",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.10880.12624",
+                                "idEngPro": "",
+                                "descricao": "Rachar placas",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.47401.3249",
+                            "idEngPro": "",
+                            "descricao": "Impreg tecido SUP+filme+EVA",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.49113.6210",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.20832.65016",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 40,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.30648.13341",
+                            "idEngPro": "",
+                            "descricao": "Impreg tecido INF+filme+EVA",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.5392.55653",
+                        "idEngPro": "",
+                        "codificacao": "1210553",
+                        "nome": "Cabedal Interno  - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.64.32580",
+                            "idEngPro": "",
+                            "codificacao": "1210599",
+                            "nome": "Impregna��o Filme c/ o Tecido + EVA - 12105",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [
+                              {
+                                "id": "52860.7714.18132.36121",
+                                "idEngPro": "",
+                                "codificacao": "1178090",
+                                "nome": "Placa rachada cabedal int - 12105",
+                                "fabrica": "7001",
+                                "eventos": "0",
+                                "versaoMockup": "",
+                                "desconsideraTempoCiclo": false,
+                                "status": "Escala Liberado",
+                                "componentes": [],
+                                "processos": [
+                                  {
+                                    "id": "52860.7714.52612.14955",
+                                    "idEngPro": "",
+                                    "descricao": "Requadramento",
+                                    "sequencia": 20,
+                                    "desconsideraTempoCiclo": "FALSE",
+                                    "eventos": []
+                                  },
+                                  {
+                                    "id": "52860.7714.28464.33845",
+                                    "idEngPro": "",
+                                    "descricao": "Rachar placas",
+                                    "sequencia": 10,
+                                    "desconsideraTempoCiclo": "FALSE",
+                                    "eventos": []
+                                  }
+                                ]
+                              }
+                            ],
+                            "processos": [
+                              {
+                                "id": "52860.7714.52896.32212",
+                                "idEngPro": "",
+                                "descricao": "Impreg tecido SUP+filme+EVA",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.18632.45781",
+                                "idEngPro": "",
+                                "descricao": "Recebimento/Armazenagem",
+                                "sequencia": 40,
+                                "desconsideraTempoCiclo": "TRUE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.19640.54028",
+                                "idEngPro": "",
+                                "descricao": "Estocagem",
+                                "sequencia": 30,
+                                "desconsideraTempoCiclo": "TRUE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.26984.39961",
+                                "idEngPro": "",
+                                "descricao": "Impreg tecido INF+filme+EVA",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.27328.38848",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio do cabedal int (BP)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.55224.47681",
+                        "idEngPro": "",
+                        "codificacao": "1210569",
+                        "nome": "Refor�o cabe 02 int - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.65280.8606",
+                            "idEngPro": "",
+                            "codificacao": "1210566",
+                            "nome": "Aplica��o de cola no refor�o cabe 02 int - 12105",
+                            "fabrica": "7505",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.31776.25959",
+                                "idEngPro": "",
+                                "descricao": "Refor�o com cola em metros",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.56232.13303",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio ref cab02int (Atom)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.62460.3682",
+                        "idEngPro": "",
+                        "descricao": "Cost planif g�spea+refor�os",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.21072.56474",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio do cabedal ext(BP)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.19936.48697",
+                    "idEngPro": "",
+                    "codificacao": "1210561",
+                    "nome": "Tiras de fech 01 e 02 - 12105",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.33920.28941",
+                        "idEngPro": "",
+                        "descricao": "Corte tira de fech 01 e 02",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.13704.9654",
+                    "idEngPro": "",
+                    "codificacao": "1210565",
+                    "nome": "Refor�o cabe 01 int - 12105",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.32620.50733",
+                        "idEngPro": "",
+                        "codificacao": "1210564",
+                        "nome": "Aplica��o de cola no refor�o cabe 01 int - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.37976.24407",
+                            "idEngPro": "",
+                            "descricao": "Refor�o com cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.5368.44198",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio ref cab01int(Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.2792.49645",
+                    "idEngPro": "",
+                    "codificacao": "1210524",
+                    "nome": "Passador Frontal Injetado (TRANCA CANAL PASSADOR EXTERNO)  - 12105",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.37484.15169",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.56760.12389",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.18208.25373",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo frontal int",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.58016.51141",
+                    "idEngPro": "",
+                    "codificacao": "1210562",
+                    "nome": "Tira fech e Tira tras cost (1� ETAPA) - 12105",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.22372.56054",
+                        "idEngPro": "",
+                        "codificacao": "1210559",
+                        "nome": "Tira de fech 03 + 04 e 05 traseira - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.25952.35797",
+                            "idEngPro": "",
+                            "descricao": "Corte tira fech 03+04 e05 tras",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.6064.52273",
+                        "idEngPro": "",
+                        "codificacao": "1210556",
+                        "nome": "Plastisol Ponteiras - 12105",
+                        "fabrica": "7501",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.5584.50279",
+                            "idEngPro": "",
+                            "descricao": "Fabrica��o de etiqueta (Ex.: 82363)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.38432.17207",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.5744.11110",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.33312.31816",
+                        "idEngPro": "",
+                        "codificacao": "1210577",
+                        "nome": "Velcro Gancho Tira 03 - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.34676.29027",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho(378a41)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.54737.3377",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho (42a45)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.9260.46930",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho(334a36)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.36984.32598",
+                        "idEngPro": "",
+                        "codificacao": "1210581",
+                        "nome": "Velcro Argola Tira 05 - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.5468.12078",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel argola(42ao45)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.10124.34721",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel rgola(33/4a36)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.23016.36236",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel argola(378a41)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.42484.4982",
+                        "idEngPro": "",
+                        "codificacao": "1210576",
+                        "nome": "Velcro Argola Tira 03  - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.46064.43085",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel argola(334a36)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.10968.7208",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel argola (42a45)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.28516.25832",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel argola(378a41)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.45924.1359",
+                        "idEngPro": "",
+                        "codificacao": "1210582",
+                        "nome": "Velcro Gancho Tira 05 - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.49504.15116",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro gancho 371",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.14408.59579",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro gancho 425",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.31956.45697",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro gancho 336",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.46688.16728",
+                        "idEngPro": "",
+                        "codificacao": "1210580",
+                        "nome": "Velcro Gancho Tira 04 - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.38352.46188",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho(334a36)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.49792.41242",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho(378a41)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.22744.59805",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio vel gancho(42ao45)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.64640.45639",
+                        "idEngPro": "",
+                        "codificacao": "1210549",
+                        "nome": "Refor�o laminado - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.10448.12912",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio ref  laminado (Atom)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.14116.38255",
+                        "idEngPro": "",
+                        "codificacao": "1210579",
+                        "nome": "Velcro Argola Tira 04 - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.48136.39374",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velc argola (42ao45)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.148.12680",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velc argola(37/8a41)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.17696.28792",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velc argola(33/4a36)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.14440.58437",
+                        "idEngPro": "",
+                        "codificacao": "1210550",
+                        "nome": "Enfeite refletivo  - 12105",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.42600.43724",
+                            "idEngPro": "",
+                            "descricao": "Corte plc etiqueta (Atom)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.54640.24364",
+                            "idEngPro": "",
+                            "descricao": "Recorte plc da etiqueta",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.1936.50614",
+                            "idEngPro": "",
+                            "descricao": "Serigrafia placa do enfeite (1T)",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.47104.25859",
+                        "idEngPro": "",
+                        "descricao": "Costura (1�  etapa)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.38480.10949",
+                    "idEngPro": "",
+                    "descricao": "Costura Cabedal Inter(2�etapa)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.41392.59555",
+                "idEngPro": "",
+                "descricao": "Expedi��o",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.61344.31794",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.1084.30036",
+                "idEngPro": "",
+                "descricao": "Costura final (3� etapa)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.50068.32620",
+            "idEngPro": "",
+            "descricao": "TS Sola/Montagem-Palm.PU",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.59228.21649",
+            "idEngPro": "",
+            "descricao": "Estocagem",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          }
+        ]
+      }
+    ]
+  }
+]

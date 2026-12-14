@@ -1,0 +1,112 @@
+{
+  "id": "52860.7714.13888.19054",
+  "idEngPro": "",
+  "codificacao": "1227355",
+  "nome": "Plastisol Ponteiras Cart. A+B+C+D+E - 12273",
+  "fabrica": "7501",
+  "eventos": "0, A, B, C, D, E",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.12952.31242",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.34808.11842",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.228.6560",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.41120.25016",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.15432.59960",
+          "nome": "C"
+        },
+        {
+          "id": "52860.7714.35464.63543",
+          "nome": "D"
+        },
+        {
+          "id": "52860.7714.9080.46237",
+          "nome": "E"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.12952.35761",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.34808.11842",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.228.6560",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.41120.25016",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.15432.59960",
+          "nome": "C"
+        },
+        {
+          "id": "52860.7714.35464.63543",
+          "nome": "D"
+        },
+        {
+          "id": "52860.7714.9080.46237",
+          "nome": "E"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.25872.39710",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta - Exist. 11724",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": [
+        {
+          "id": "52860.7714.34808.11842",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.228.6560",
+          "nome": "A"
+        },
+        {
+          "id": "52860.7714.41120.25016",
+          "nome": "B"
+        },
+        {
+          "id": "52860.7714.15432.59960",
+          "nome": "C"
+        },
+        {
+          "id": "52860.7714.35464.63543",
+          "nome": "D"
+        },
+        {
+          "id": "52860.7714.9080.46237",
+          "nome": "E"
+        }
+      ]
+    }
+  ]
+}

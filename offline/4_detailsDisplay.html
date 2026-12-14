@@ -1,0 +1,129 @@
+<html><head><script language="javascript">
+ 
+  var MUST_ENTER_VALID_NUMERIC_VALUE = "Campo Obrigatório e Inteiro:";
+  var VALIDATION_METHOD_UNDEFINED = "Validation Method not defined :";
+  var SAVE_CHANGES = "Salvar Alterações....";
+  var MUST_ENTER_VALID_VALUE = "Preenchimento Obrigatório : ";
+  var MUST_ENTER_VALID_INTERGER_VALUE = "Campo Obrigatório e Inteiro :";
+  var BAD_CHARS = "The following Characters are Un-supported Bad Name:";
+  var BAD_NAME_CHARS = "The following Characters are Bad Name Characters:";
+  var RESTRICTED_BAD_CHARS = "The following Characters are Un-Supported Restricted Characters:";
+  var CUSTOM_VALIDATION_FAILED = "The custom validation failed.";
+  var NAME_FIELD_EMPTY = "System settings do not allow a Business Object(s) to be created with an empty string for the Name";
+  var NAME_MORETHAN_127_CHARACTERS = "System settings do not allow a Business Object(s) to be created with more than 127 Characters for the Name";
+  var DECIMAL_SYMBOL_IS = "Current Decimal Symbol is";
+  
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+<title>PRO-475379</title>
+  
+<script language="JavaScript" type="text/javascript">
+function getTopAccessFrame() {
+    var oTop = this;
+    while(oTop && oTop.parent != oTop && oTop.name != "mxPortletContent" ){
+        try{
+            var doc = oTop.parent.test = "temp";
+        }catch(e){
+            break;
+        }
+
+        oTop = oTop.parent;
+    }
+    
+    try{
+    	while(oTop.name != "mxPortletContent" && oTop.opener && oTop.opener.top){
+    		var docOpenerTop = oTop.opener.top.test = "temp";
+        	oTop = oTop.opener.top
+    	}
+	}catch(e){
+	
+	}
+	    
+    return oTop;
+}
+
+var topAccessFrame = getTopAccessFrame();
+if(typeof topAccessFrame.emxUIConstants != "object"){
+    document.write("<scri" + "pt language=\"JavaScript\" type=\"text/javascript\" src=\"../common/emxUIConstantsJavaScriptInclude.jsp\"></scr" + "ipt>");
+    //alert(location.href);
+}else{
+    var emxUIConstants = topAccessFrame.emxUIConstants;
+}
+
+</script>
+<script language="javascript" src="../common/scripts/emxUIConstants.js"></script>
+<script language="javascript" src="../common/scripts/emxUICore.js"></script>
+<script language="javascript" src="../common/scripts/emxUICoreMenu.js"></script>
+<script language="javascript">
+  addStyleSheet('emxUICalendar');
+</script><link rel="stylesheet" type="text/css" href="../common/styles/emxUICalendar.css">
+
+  <script language="javascript" src="scripts/emxUIFormUtil.js"></script>
+  <script language="javascript" src="scripts/emxUIModal.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="javascript" src="/v6r2011x/common/scripts/emxUIModal.js"></script>
+<script language="Javascript">  
+
+</script>
+
+
+
+
+<script language="JavaScript">
+
+    var DisplayErrorMsg = "";
+
+</script>
+
+  
+
+<script language="javascript" type="text/javascript">   
+function initialLoad()	
+{	
+	var dispalyHref = "emxFormViewDisplay.jsp?form=GRD_IPRF003_W_22&formHeader=grd.PageHeader.OperacaoDetalhes&toolbar=GRD_IPRF003_T_2&suiteKey=ProgramCentral&StringResourceFileId=emxProgramCentralStringResource&SuiteDirectory=programcentral&objectId=52860.7714.4544.26571&relId=null&jsTreeID=root&originalHeader=grd.PageHeader.OperacaoDetalhes&parsedHeader=Detalhes+do+Processo&timeStamp=1797239649928&findMxLink=null&submitMethod=GET";
+	//modified for bug :345217
+	var objListWindow = findFrame(window, "formViewHeader");	
+	if(objListWindow){
+		if(objListWindow.applyFormFilter)
+			objListWindow.applyFormFilter(objListWindow.document,dispalyHref);	
+	}
+}
+   
+</script>
+
+</head>
+
+
+                        <frameset id="framesetViewForm" rows="79,*,0" framespacing="0" border="0" frameborder="no" onunload="JavaScript:purgeViewFormData('1797239649928')">
+                        <frame name="formViewHeader" src="emxFormViewHeader.jsp?form=GRD_IPRF003_W_22&amp;formHeader=grd.PageHeader.OperacaoDetalhes&amp;toolbar=GRD_IPRF003_T_2&amp;suiteKey=ProgramCentral&amp;StringResourceFileId=emxProgramCentralStringResource&amp;SuiteDirectory=programcentral&amp;objectId=52860.7714.4544.26571&amp;relId=null&amp;jsTreeID=root&amp;originalHeader=grd.PageHeader.OperacaoDetalhes&amp;parsedHeader=Detalhes+do+Processo&amp;timeStamp=1797239649928&amp;findMxLink=null&amp;submitMethod=GET" noresize="" marginheight="10" marginwidth="10" border="0" scrolling="no" onload="setTimeout('initialLoad()',150);">
+                        <frame name="formViewDisplay" src="" noresize="" marginheight="0" marginwidth="10">
+                        <frame name="formViewHidden" src="emxBlank.jsp" noresize="noresize" marginheight="0" marginwidth="10" border="0" scrolling="no">
+                        </frameset>
+
+
+
+
+
+</html>

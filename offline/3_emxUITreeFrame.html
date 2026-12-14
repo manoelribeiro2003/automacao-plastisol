@@ -1,0 +1,95 @@
+<html><head><script language="Javascript">
+var frameDisplay="";
+var currentMode;
+var sAction;
+var sMode;
+var menuName;
+var selectedStructure;
+var treemode ="details";
+var structTreeName ="null";
+var selectedStruct ="null";
+var structureLoaded ="null";
+var rootStructureId ="52860.7714.4544.26571";
+  
+     sMode="details";
+  
+  
+     sAction=false;
+  
+
+ if(top.objStructureTree.structureMode)
+  currentMode=top.objStructureTree.structureMode;
+ if(top.objStructureTree.menuName)
+  menuName=top.objStructureTree.menuName;
+ if(top.objStructureTree.selectedStructure)
+  selectedStructure=top.objStructureTree.selectedStructure;
+
+
+    if(top.objStructureTree.root)
+     rootStructureId=top.objStructureTree.root.objectID;
+
+    var queryst="";
+  if(menuName != null && menuName !="" && selectedStructure !="" && selectedStructure != null && selectedStructure !="undefined" && menuName != "undefined"){
+    if(sAction)
+    {
+       if(currentMode != "undefined" && (currentMode) && currentMode != null && currentMode !="")
+         {
+           sMode=currentMode;
+         }
+
+        structureLoaded="true";
+        structTreeName =menuName;
+        selectedStruct =selectedStructure;
+    }else{
+        queryst="&structureLoaded=true";
+         if(currentMode != "undefined" && (currentMode) && currentMode != null && currentMode !="")
+         {
+           sMode=currentMode;
+         }
+        structureLoaded="true";
+        structTreeName =menuName;
+        selectedStruct =selectedStructure;
+    }
+  }
+
+    if(sAction){
+        if(sMode=="structure"){
+                    frameDisplay+="<frameset rows=\"25,*\" framespacing=\"0\" frameborder=\"yes\">";
+                    frameDisplay+="<frame name=\"emxUITreeBar\" src=\"emxTreeBar.jsp?treemode="+sMode+"&structureLoaded="+structureLoaded+"&selectedStructure="+selectedStruct+"&structureTreeName="+structTreeName+"&rootStructureId="+rootStructureId+"&mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" noresize=\"noresize\" scrolling=\"no\" frameborder=\"no\"  marginwidth=\"0\" marginheight=\"0\"/>";
+                    frameDisplay+="<frameset rows=\"200,*\" frameborder=\"yes\" framespacing=\"5\">";
+                    frameDisplay+="<frame name=\"emxUIStructureTree\" src=\"emxTreeRefresh.jsp?tree=structure\" marginwidth=\"8\" marginheight=\"8\" />";
+                    frameDisplay+="<frame name=\"treeDisplay\" src=\"emxTreeRefresh.jsp?tree=details\" marginwidth=\"0\" marginheight=\"0\" />";
+                    frameDisplay+="</frameset>";
+                    frameDisplay+="</frameset>";
+        } else {
+                    frameDisplay+="<frameset rows=\"25,*\" framespacing=\"0\" frameborder=\"yes\">";
+                    frameDisplay+="<frame name=\"emxUITreeBar\" src=\"emxTreeBar.jsp?treemode="+sMode+"&structureLoaded="+structureLoaded+"&selectedStructure="+selectedStruct+"&structureTreeName="+structTreeName+"&rootStructureId="+rootStructureId+"&mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" noresize=\"noresize\" scrolling=\"no\" frameborder=\"no\"  marginwidth=\"0\" marginheight=\"0\"/>";
+                    frameDisplay+="<frame name=\"treeDisplay\" src=\"emxTreeRefresh.jsp?tree=details\" marginwidth=\"0\" marginheight=\"0\" />";
+                    frameDisplay+="</frameset>";
+       }
+ } else {
+
+              if(sMode=="structure"){
+                    frameDisplay+="<frameset rows=\"25,*\" framespacing=\"0\" frameborder=\"yes\">";
+                    frameDisplay+=" <frame name=\"emxUITreeBar\" src=\"emxTreeBar.jsp?treemode="+sMode+queryst+"&selectedStructure="+selectedStruct+"&structureTreeName="+structTreeName+"&rootStructureId="+rootStructureId+"&mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" noresize=\"noresize\" scrolling=\"no\" frameborder=\"no\"  marginwidth=\"0\" marginheight=\"0\"/>";
+                    frameDisplay+="<frameset rows=\"200,*\" frameborder=\"yes\" framespacing=\"5\">";
+                    frameDisplay+="<frame name=\"emxUIStructureTree\" src=\"emxTreeRefresh.jsp?tree=structure\" marginwidth=\"8\" marginheight=\"8\" />";
+                    frameDisplay+="<frame name=\"treeDisplay\" src=\"../common/emxTreeDisplay.jsp?mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" marginwidth=\"0\" marginheight=\"0\" />";
+                    frameDisplay+="</frameset>";
+                    frameDisplay+="</frameset>";
+              } else {
+                         frameDisplay+="<frameset rows=\"25,*\" framespacing=\"0\" frameborder=\"yes\">";
+                         frameDisplay+=" <frame name=\"emxUITreeBar\" src=\"emxTreeBar.jsp?treemode="+sMode+queryst+"&selectedStructure="+selectedStruct+"&structureTreeName="+structTreeName+"&rootStructureId="+rootStructureId+"&mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" noresize=\"noresize\" scrolling=\"no\" frameborder=\"no\"  marginwidth=\"0\" marginheight=\"0\"/>";
+                         frameDisplay+=" <frame name=\"treeDisplay\" src=\"../common/emxTreeDisplay.jsp?mode=replace&treemode=details&emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" marginwidth=\"0\" marginheight=\"0\" />";
+                         frameDisplay+="</frameset>";
+
+         }
+
+
+
+    }
+document.write(frameDisplay);
+
+</script></head><frameset rows="25,*" framespacing="0" frameborder="yes"> <frame name="emxUITreeBar" src="emxTreeBar.jsp?treemode=details&amp;selectedStructure=null&amp;structureTreeName=null&amp;rootStructureId=52860.7714.4544.26571&amp;mode=replace&amp;treemode=details&amp;emxSuiteDirectory=programcentral&amp;objectId=52860.7714.4544.26571" noresize="noresize" scrolling="no" frameborder="no" marginwidth="0" marginheight="0"> <frame name="treeDisplay" src="../common/emxTreeDisplay.jsp?mode=replace&amp;treemode=details&amp;emxSuiteDirectory=programcentral&amp;objectId=52860.7714.4544.26571" marginwidth="0" marginheight="0"></frameset>
+
+</html>

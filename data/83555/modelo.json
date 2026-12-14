@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "52860.7714.57872.30772",
+    "idEngPro": "",
+    "codigo": "83555",
+    "descricao": "RIDER RX TRUE  AD",
+    "fabrica": "7506",
+    "status": "Prototipo Liberado",
+    "inicioProducaoModelo": "03/2023\n",
+    "dataUltimaAlteracao": "22/10/2025 14:55:00",
+    "componentes": [
+      {
+        "id": "52860.7714.25728.55907",
+        "idEngPro": "",
+        "codificacao": "83555",
+        "nome": "Produto Pronto - 83555",
+        "fabrica": "7506",
+        "eventos": "0",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.17360.56295",
+            "idEngPro": "",
+            "codificacao": "8355514",
+            "nome": "Pr� Montagem, aplica��o de UV na palmilha - 83555",
+            "fabrica": "7506",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.16832.9636",
+                "idEngPro": "",
+                "codificacao": "8355513",
+                "nome": "Palmilha de EVA - 83555",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.36536.37389",
+                    "idEngPro": "",
+                    "codificacao": "8355590",
+                    "nome": "Placa rachada da palmilha - 83555",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.12708.37910",
+                        "idEngPro": "",
+                        "descricao": "Rachar placas",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.48288.49215",
+                    "idEngPro": "",
+                    "descricao": "Conformagem plc da palmilha",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.60736.61580",
+                    "idEngPro": "",
+                    "descricao": "Estocagem",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.51328.24953",
+                    "idEngPro": "",
+                    "descricao": "Corte plc da palmilha (Jato)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.63872.22517",
+                    "idEngPro": "",
+                    "descricao": "Recebimento/armazenamento",
+                    "sequencia": 40,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.4340.56858",
+                "idEngPro": "",
+                "descricao": "Pr�-Montagem, Aplica��o UV, Palmilha, Ad/Inf",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.15424.8174",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.6372.45637",
+            "idEngPro": "",
+            "codificacao": "8355586",
+            "nome": "Sola Injetada  - 83555",
+            "fabrica": "7506",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.47804.59332",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.4436.2952",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola (IP 82137)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.49716.19415",
+            "idEngPro": "",
+            "codificacao": "8355501",
+            "nome": "Cabedal Costurado (2� Etapa) - 83555",
+            "fabrica": "7505",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.15569.1717",
+                "idEngPro": "",
+                "codificacao": "8355576",
+                "nome": "Velcro 02 gancho - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.36768.22543",
+                    "idEngPro": "",
+                    "descricao": "Cor velcro 02 gan (33 ao 35)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.52464.20530",
+                    "idEngPro": "",
+                    "descricao": "Cor velcro 02 gan (41 ao 45)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.21073.4329",
+                    "idEngPro": "",
+                    "descricao": "Cor velcro 02 gan (36 ao 40)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.6536.9147",
+                "idEngPro": "",
+                "codificacao": "8355565",
+                "nome": "Costura Tiras 1� Etapa - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.27976.8405",
+                    "idEngPro": "",
+                    "codificacao": "8355561",
+                    "nome": "Forro tira traseira  - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.37888.19045",
+                        "idEngPro": "",
+                        "codificacao": "8355599",
+                        "nome": "Impregna��o filme c/ o tecido + EVA tira tras - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.52560.26676",
+                            "idEngPro": "",
+                            "codificacao": "8355592",
+                            "nome": "Placa rachada forro tr tras - 83555",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.55312.57755",
+                                "idEngPro": "",
+                                "descricao": "Requadramento",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.39616.9786",
+                                "idEngPro": "",
+                                "descricao": "Rachar plc da tira traseira",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.56320.64845",
+                            "idEngPro": "",
+                            "descricao": "Impregna��o tecido+filme+EVA",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.9216.17957",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.20992.16581",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/armazenamento",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.36056.63513",
+                        "idEngPro": "",
+                        "descricao": "Corte forro tira traseira (BP)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.64256.54150",
+                    "idEngPro": "",
+                    "codificacao": "8355522",
+                    "nome": "Passador Frontal Int./Ext. Injetado - 83555",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.45600.6362",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.39328.50161",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo frontal int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.14400.52456",
+                        "idEngPro": "",
+                        "descricao": "Recebimento / Armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.12236.33804",
+                    "idEngPro": "",
+                    "codificacao": "8355523",
+                    "nome": "Passador traseiro int/ext injetado (PARTICIPA��O) - 83555",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.39788.39017",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.52728.53564",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.13072.23469",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo traseiro int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.21944.5967",
+                    "idEngPro": "",
+                    "codificacao": "8355566",
+                    "nome": "Bordado 1� etapa - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.63328.40665",
+                        "idEngPro": "",
+                        "codificacao": "8355567",
+                        "nome": "Aplic. de cola em metros no ref. da tiras 01/02/03/05 - 83555",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.544.28410",
+                            "idEngPro": "",
+                            "descricao": "Aplic de cola em metro",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.51608.52288",
+                        "idEngPro": "",
+                        "descricao": "Cort refor postes (� fio) ATOM",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.11424.17367",
+                        "idEngPro": "",
+                        "descricao": "Bordad do ref. postes",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.21916.57608",
+                        "idEngPro": "",
+                        "descricao": "Recorte dos postes refor�os",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.37856.59861",
+                    "idEngPro": "",
+                    "codificacao": "8355562",
+                    "nome": "Forro tira 01 int  - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.56832.46941",
+                        "idEngPro": "",
+                        "codificacao": "8355599",
+                        "nome": "Impregna��o filme c/ o tecido + EVA tira 01 int - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.23184.25425",
+                            "idEngPro": "",
+                            "codificacao": "8355592",
+                            "nome": "Placa rachada da tira 01 - 83555",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.10240.32694",
+                                "idEngPro": "",
+                                "descricao": "Rachar plc da tira 01",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.25936.60699",
+                                "idEngPro": "",
+                                "descricao": "Requadramento",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.39936.20769",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.9728.50062",
+                            "idEngPro": "",
+                            "descricao": "Impregna��o tecido+filme+EVA",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.28160.59457",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/armazenamento",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.9216.60822",
+                        "idEngPro": "",
+                        "descricao": "Corte forro tira 01 int (BP)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.42736.25272",
+                    "idEngPro": "",
+                    "codificacao": "8355556",
+                    "nome": "Plastisol Ponteiras - 83555",
+                    "fabrica": "7501",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.55376.2023",
+                        "idEngPro": "",
+                        "descricao": "Fab. de etiqueta - Exist. 82137",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.64192.16602",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.7472.49195",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.48816.28208",
+                    "idEngPro": "",
+                    "codificacao": "8355560",
+                    "nome": "Etiqueta traseira  - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.51568.43538",
+                        "idEngPro": "",
+                        "descricao": "Corte placa da etiqueta (Zund)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.4480.26428",
+                        "idEngPro": "",
+                        "descricao": "Serig. placa da etiqueta (1T)",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.35872.65299",
+                        "idEngPro": "",
+                        "descricao": "Recorte da placa da etiqueta",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.60280.35591",
+                    "idEngPro": "",
+                    "codificacao": "8355564",
+                    "nome": "Forro tira 05 ext - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.43912.31567",
+                        "idEngPro": "",
+                        "codificacao": "8355599",
+                        "nome": "Impregna��o filme c/ o tecido + EVA tira 05 ext  - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.23696.41214",
+                            "idEngPro": "",
+                            "codificacao": "8355592",
+                            "nome": "Placa rachada da tira 05 - 83555",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.34424.30550",
+                                "idEngPro": "",
+                                "descricao": "Rachar plc da tira 05",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.30848.11936",
+                                "idEngPro": "",
+                                "descricao": "Requadramento",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.54640.25111",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.16508.33222",
+                            "idEngPro": "",
+                            "descricao": "Impregna��o tecido+filme+EVA",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.23660.46748",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/armazenamento",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.8884.44738",
+                        "idEngPro": "",
+                        "descricao": "Corte forro tira 05 ext (BP)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.132.15495",
+                    "idEngPro": "",
+                    "codificacao": "8355568",
+                    "nome": "Etiqueta tr fech tras  - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.42472.24887",
+                        "idEngPro": "",
+                        "descricao": "Corte placa da etiqueta (Zund)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.55148.3190",
+                        "idEngPro": "",
+                        "descricao": "Recorte da placa da etiqueta",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.14964.25859",
+                        "idEngPro": "",
+                        "descricao": "Serig. placa da etiqueta (1T)",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.11476.20324",
+                    "idEngPro": "",
+                    "codificacao": "8355563",
+                    "nome": "Forro tira 02 int e 03 ext  - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.56452.61091",
+                        "idEngPro": "",
+                        "codificacao": "8355599",
+                        "nome": "Impregna��o filme c/ o tecido + EVA tira 02 int/tira 03 ext  - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.19940.26407",
+                            "idEngPro": "",
+                            "codificacao": "8355592",
+                            "nome": "Placa rachada das tiras 02 e 03  - 83555",
+                            "fabrica": "7001",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.34244.60985",
+                                "idEngPro": "",
+                                "descricao": "Requadramento",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.27092.62279",
+                                "idEngPro": "",
+                                "descricao": "Rachar plc das tiras 02 e 03",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.64532.33867",
+                            "idEngPro": "",
+                            "descricao": "Impregna��o tecido+filme+EVA",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.5056.46223",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/armazenamento",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.5056.4188",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.22204.61197",
+                        "idEngPro": "",
+                        "descricao": "Corte forro tira 02 int/03 ext (BP)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.27793.665",
+                    "idEngPro": "",
+                    "codificacao": "8355577",
+                    "nome": "Velcro 02 argola - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.38520.38025",
+                        "idEngPro": "",
+                        "descricao": "Cort velc 02 argola (41 ao 45)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.3964.54461",
+                        "idEngPro": "",
+                        "descricao": "Cort velc 02 argola (33 ao 35)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.7540.46673",
+                        "idEngPro": "",
+                        "descricao": "Cort velc 02 argola (36 ao 40)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.11052.51777",
+                    "idEngPro": "",
+                    "descricao": "Costura final Proposta Sobral",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.29768.10548",
+                    "idEngPro": "",
+                    "descricao": "Costura final - 1� Etapa",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.6744.11192",
+                "idEngPro": "",
+                "codificacao": "8355564",
+                "nome": "Forro tira 05 ext. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.12800.3806",
+                    "idEngPro": "",
+                    "codificacao": "8355599",
+                    "nome": "Impregna��o filme c/ o tecido + EVA tira 05 ext. - 83555",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.18036.25475",
+                        "idEngPro": "",
+                        "codificacao": "8355592",
+                        "nome": "Placa rachada da tira 05. - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.40600.25594",
+                            "idEngPro": "",
+                            "descricao": "Rachar plc da tira 05",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.62240.20834",
+                            "idEngPro": "",
+                            "descricao": "Requadramento",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.52648.25522",
+                        "idEngPro": "",
+                        "descricao": "Impregna��o tecido+filme+EVA",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.58312.30304",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.24128.18444",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.51660.49025",
+                    "idEngPro": "",
+                    "descricao": "Corte forro tira 05 ext (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.5456.33010",
+                "idEngPro": "",
+                "codificacao": "8355566",
+                "nome": "Bordado 1� etapa. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.56312.25652",
+                    "idEngPro": "",
+                    "codificacao": "8355567",
+                    "nome": "Aplic. de cola em metros no ref. das tiras 01/02/03/05 - 83555",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.880.15568",
+                        "idEngPro": "",
+                        "descricao": "Aplic de cola em metro",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.51240.54434",
+                    "idEngPro": "",
+                    "descricao": "Recorte dos postes refor�os",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.3449.1486",
+                    "idEngPro": "",
+                    "descricao": "Cort refor postes (� fio) ATOM",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.30064.27102",
+                    "idEngPro": "",
+                    "descricao": "Bordad do ref. postes",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.35352.24671",
+                "idEngPro": "",
+                "codificacao": "8355560",
+                "nome": "Etiqueta traseira. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.65045.895",
+                    "idEngPro": "",
+                    "descricao": "Serig. placa da etiqueta (1T)",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.49476.28001",
+                    "idEngPro": "",
+                    "descricao": "Corte placa da etiqueta (Zund)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.24492.56202",
+                    "idEngPro": "",
+                    "descricao": "Recorte da placa da etiqueta",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.40304.49670",
+                "idEngPro": "",
+                "codificacao": "8355561",
+                "nome": "Forro tira traseira. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.40520.9153",
+                    "idEngPro": "",
+                    "codificacao": "8355599",
+                    "nome": "Impregna��o filme c/ o tecido + EVA tira tras. - 83555",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.55320.26309",
+                        "idEngPro": "",
+                        "codificacao": "8355592",
+                        "nome": "Placa rachada forro tr tras. - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.59316.60643",
+                            "idEngPro": "",
+                            "descricao": "Rachar plc da tira traseira",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.10084.17018",
+                            "idEngPro": "",
+                            "descricao": "Requadramento",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.53440.58236",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.64649.1117",
+                        "idEngPro": "",
+                        "descricao": "Impregna��o tecido+filme+EVA",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.31024.45078",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.62144.21762",
+                    "idEngPro": "",
+                    "descricao": "Corte forro tira traseira (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.45672.14181",
+                "idEngPro": "",
+                "codificacao": "8355568",
+                "nome": "Etiqueta tr fech tras. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.49104.60785",
+                    "idEngPro": "",
+                    "descricao": "Corte placa da etiqueta (Zund)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.57976.12518",
+                    "idEngPro": "",
+                    "descricao": "Serig. placa da etiqueta (1T)",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.10184.8288",
+                    "idEngPro": "",
+                    "descricao": "Recorte da placa da etiqueta",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.48224.14731",
+                "idEngPro": "",
+                "codificacao": "8355563",
+                "nome": "Forro tira 02 int e 03 ext. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.51784.52356",
+                    "idEngPro": "",
+                    "codificacao": "8355599",
+                    "nome": "Impregna��o filme c/ o tecido + EVA tira 02 int/tira 03 ext. - 83555",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.1808.55217",
+                        "idEngPro": "",
+                        "codificacao": "8355592",
+                        "nome": "Placa rachada das tiras 02 e 03. - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.41120.59172",
+                            "idEngPro": "",
+                            "descricao": "Requadramento",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.19280.57882",
+                            "idEngPro": "",
+                            "descricao": "Rachar plc das tiras 02 e 03",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.44880.12555",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.2340.58492",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.21884.23764",
+                        "idEngPro": "",
+                        "descricao": "Impregna��o tecido+filme+EVA",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.59552.51586",
+                    "idEngPro": "",
+                    "descricao": "Corte forro tira 02 int/03 ext (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.55772.30658",
+                "idEngPro": "",
+                "codificacao": "8355579",
+                "nome": "Velcro 01 argola - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.35020.9400",
+                    "idEngPro": "",
+                    "descricao": "Corte velcro 01 argola (36 ao 45)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.3072.33203",
+                    "idEngPro": "",
+                    "descricao": "Corte velcro 01 argola (33 ao 35)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.64204.51317",
+                "idEngPro": "",
+                "codificacao": "8355523",
+                "nome": "Passador traseiro int/ext. injetado (PARTICIPA��O)  - 83555",
+                "fabrica": "7503",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.59536.40584",
+                    "idEngPro": "",
+                    "descricao": "Recebimento/Armazenagem",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.61092.6894",
+                    "idEngPro": "",
+                    "descricao": "Inje��o do elo traseiro int/ext",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.17920.56804",
+                    "idEngPro": "",
+                    "descricao": "Expedi��o",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.12232.39323",
+                "idEngPro": "",
+                "codificacao": "8355578",
+                "nome": "Velcro 01 gancho - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.53940.54846",
+                    "idEngPro": "",
+                    "descricao": "Corte velcro 01 gancho (33 ao 35)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.22960.45355",
+                    "idEngPro": "",
+                    "descricao": "Corte velcro 01 gancho (36 ao 45)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.30000.19077",
+                "idEngPro": "",
+                "codificacao": "8355522",
+                "nome": "Passador Frontal Int./Ext Injetado - 83555",
+                "fabrica": "7503",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.46140.46978",
+                    "idEngPro": "",
+                    "descricao": "Recebimento / Armazenamento",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.23776.25147",
+                    "idEngPro": "",
+                    "descricao": "Expedi��o",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.26888.44783",
+                    "idEngPro": "",
+                    "descricao": "Inje��o do elo frontal int/ext",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.54980.56313",
+                "idEngPro": "",
+                "codificacao": "8355562",
+                "nome": "Forro tira 01 int. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.53144.61888",
+                    "idEngPro": "",
+                    "codificacao": "8355599",
+                    "nome": "Impregna��o filme c/ o tecido + EVA tira 01 int. - 83555",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.47088.46557",
+                        "idEngPro": "",
+                        "codificacao": "8355592",
+                        "nome": "Placa rachada da tira 01. - 83555",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.63180.23344",
+                            "idEngPro": "",
+                            "descricao": "Requadramento",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.17188.51553",
+                            "idEngPro": "",
+                            "descricao": "Rachar plc da tira 01",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.57140.17945",
+                        "idEngPro": "",
+                        "descricao": "Impregna��o tecido+filme+EVA",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.61136.42642",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.7908.38583",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.50312.33162",
+                    "idEngPro": "",
+                    "descricao": "Corte forro tira 01 int (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.63688.24515",
+                "idEngPro": "",
+                "codificacao": "8355556",
+                "nome": "Plastisol Ponteiras. - 83555",
+                "fabrica": "7501",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.42984.64504",
+                    "idEngPro": "",
+                    "descricao": "Estocagem",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.54192.56010",
+                    "idEngPro": "",
+                    "descricao": "Recebimento/Armazenagem",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.11072.11428",
+                    "idEngPro": "",
+                    "descricao": "Fab. de etiqueta - Exist. 82137",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.24244.3127",
+                "idEngPro": "",
+                "codificacao": "8355577",
+                "nome": "Velcro 02 argola. - 83555",
+                "fabrica": "7505",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.37716.65517",
+                    "idEngPro": "",
+                    "descricao": "Cort velc 02 argola (33 ao 35)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.6632.36887",
+                    "idEngPro": "",
+                    "descricao": "Cort velc 02 argola (36 ao 40)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.10000.1796",
+                    "idEngPro": "",
+                    "descricao": "Cort velc 02 argola (41 ao 45)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.35596.23762",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 40,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.48041.1746",
+                "idEngPro": "",
+                "descricao": "Expedi��o",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.5900.38777",
+                "idEngPro": "",
+                "descricao": "Costura final - 2� Etapa",
+                "sequencia": 50,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.41980.4040",
+                "idEngPro": "",
+                "descricao": "Costura final Proposta Sobral",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.11536.11880",
+            "idEngPro": "",
+            "descricao": "Estocagem",
+            "sequencia": 25,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.25568.20153",
+            "idEngPro": "",
+            "descricao": "Pint. Sola/Rol./Montagem",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": []
+          }
+        ]
+      }
+    ]
+  }
+]

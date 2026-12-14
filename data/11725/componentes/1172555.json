@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.55192.47845",
+  "idEngPro": "",
+  "codificacao": "1172555",
+  "nome": "Plastisol Ponteiras Tira 03 de Fechamento Cart A + B - 11725",
+  "fabrica": "7501",
+  "eventos": "0, A, B",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.46836.62392",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.63208.45772",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.32648.18532",
+      "idEngPro": "",
+      "descricao": "Fabrica��o de etiqueta (Ex.: 11724)",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    }
+  ]
+}

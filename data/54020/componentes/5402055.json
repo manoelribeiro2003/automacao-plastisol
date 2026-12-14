@@ -1,0 +1,64 @@
+{
+  "id": "52860.7714.36884.28692",
+  "idEngPro": "",
+  "codificacao": "5402055",
+  "nome": "Ponteira Plastisol (PARTICIPA��O) - 54020",
+  "fabrica": "7501",
+  "eventos": "0, A",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.40092.14771",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.20608.5936",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.5504.38928",
+          "nome": "A"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.51320.36257",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": [
+        {
+          "id": "52860.7714.20608.5936",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.5504.38928",
+          "nome": "A"
+        }
+      ]
+    },
+    {
+      "id": "52860.7714.31016.46720",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta (Exist. 12273)",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": [
+        {
+          "id": "52860.7714.20608.5936",
+          "nome": "0"
+        },
+        {
+          "id": "52860.7714.5504.38928",
+          "nome": "A"
+        }
+      ]
+    }
+  ]
+}

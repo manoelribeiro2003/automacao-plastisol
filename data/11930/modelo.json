@@ -1,0 +1,713 @@
+[
+  {
+    "id": "52860.7714.50384.55745",
+    "idEngPro": "",
+    "codigo": "11930",
+    "descricao": "RIDER TECHNO REFLEX MULE AD",
+    "fabrica": "1015",
+    "status": "Producao",
+    "inicioProducaoModelo": "03/2023\n",
+    "dataUltimaAlteracao": "21/11/2025 22:10:00",
+    "componentes": [
+      {
+        "id": "52860.7714.55064.7961",
+        "idEngPro": "",
+        "codificacao": "11930",
+        "nome": "Produto Pronto  - 11930",
+        "fabrica": "1015",
+        "eventos": "0",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.36608.1104",
+            "idEngPro": "",
+            "codificacao": "1193014",
+            "nome": "Pr� Montagem, aplica��o de UV na sola - 11930",
+            "fabrica": "1015",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.13440.54320",
+                "idEngPro": "",
+                "codificacao": "1193089",
+                "nome": "Sola EVA Injetado (10 MTZ) - 11930",
+                "fabrica": "1014",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.7144.60301",
+                    "idEngPro": "",
+                    "descricao": "Inje��o da Sola EVA (IP. 11725)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.63488.63947",
+                "idEngPro": "",
+                "descricao": "Aplica��o de UV na sola",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.59648.40566",
+            "idEngPro": "",
+            "codificacao": "1193012",
+            "nome": "Palmilha PU Injetada - 11930",
+            "fabrica": "1014",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.53352.51104",
+                "idEngPro": "",
+                "descricao": "Inje��o da palmilha (IP. 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.39720.54807",
+            "idEngPro": "",
+            "codificacao": "1193001",
+            "nome": "Cabedal Costurado (2� Etapa)  - 11930",
+            "fabrica": "1015",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.49560.24517",
+                "idEngPro": "",
+                "codificacao": "1193006",
+                "nome": "Cabedal Costurado (1� Etapa) - 11930",
+                "fabrica": "1015",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.53824.57774",
+                    "idEngPro": "",
+                    "codificacao": "1193076",
+                    "nome": "Velcro Argola Tr 03 fech  - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.45409.2087",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio velcro argola tr 03",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.39608.36771",
+                    "idEngPro": "",
+                    "codificacao": "1193055",
+                    "nome": "Plastisol Ponteiras Tira 03 de Fechamento (Exist. 82656) - 11930",
+                    "fabrica": "7501",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.57344.37076",
+                        "idEngPro": "",
+                        "descricao": "Fabrica��o de etiqueta (Ex.: 11724)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.57344.19558",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.57312.15839",
+                    "idEngPro": "",
+                    "codificacao": "1193056",
+                    "nome": "Plastisol Ponteiras Tira 04 de Fechamento (Exist. 11977) - 11930",
+                    "fabrica": "7501",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.41664.19357",
+                        "idEngPro": "",
+                        "descricao": "Estocagem",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.46880.15332",
+                        "idEngPro": "",
+                        "descricao": "Fabrica��o de etiqueta (Ex. 11567)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.52072.57592",
+                    "idEngPro": "",
+                    "codificacao": "1193022",
+                    "nome": "Passador frontal int/ext injetado (PARTICIPA��O)  - 11930",
+                    "fabrica": "1014",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.22664.34822",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo frontal int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.36128.43849",
+                    "idEngPro": "",
+                    "codificacao": "1193064",
+                    "nome": "Refor�o Enfeite Tira 03 - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.33224.43725",
+                        "idEngPro": "",
+                        "codificacao": "1193065",
+                        "nome": "Aplica��o de cola no enf tr 03 - 11930",
+                        "fabrica": "1015",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.36816.16537",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.45152.11427",
+                            "idEngPro": "",
+                            "descricao": "Refor�o com cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.8216.45873",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.4512.38505",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio ref enf tr 03 (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.45868.2076",
+                    "idEngPro": "",
+                    "codificacao": "1193061",
+                    "nome": "Tira 02 e 06 + Refor�o  - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.1872.40049",
+                        "idEngPro": "",
+                        "codificacao": "1193062",
+                        "nome": "Refor�o tira 02 e 06  - 11930",
+                        "fabrica": "1015",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [
+                          {
+                            "id": "52860.7714.52176.9872",
+                            "idEngPro": "",
+                            "codificacao": "1193063",
+                            "nome": "Aplica��o de cola no refor�o 02 e 06 - 11930",
+                            "fabrica": "1015",
+                            "eventos": "0",
+                            "versaoMockup": "",
+                            "desconsideraTempoCiclo": false,
+                            "status": "Escala Liberado",
+                            "componentes": [],
+                            "processos": [
+                              {
+                                "id": "52860.7714.40624.45009",
+                                "idEngPro": "",
+                                "descricao": "Expedi��o",
+                                "sequencia": 20,
+                                "desconsideraTempoCiclo": "TRUE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.2080.56921",
+                                "idEngPro": "",
+                                "descricao": "Refor�o com cola em metros",
+                                "sequencia": 10,
+                                "desconsideraTempoCiclo": "FALSE",
+                                "eventos": []
+                              },
+                              {
+                                "id": "52860.7714.21352.49161",
+                                "idEngPro": "",
+                                "descricao": "Recebimento/Armazenagem",
+                                "sequencia": 30,
+                                "desconsideraTempoCiclo": "TRUE",
+                                "eventos": []
+                              }
+                            ]
+                          }
+                        ],
+                        "processos": [
+                          {
+                            "id": "52860.7714.64608.15552",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio ref tira 02+06 (Atom)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.37096.57271",
+                        "idEngPro": "",
+                        "descricao": "Bord. ref Tira 02 e 06 t�xti- 3 cab",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.5712.43689",
+                        "idEngPro": "",
+                        "descricao": "Recorte tira 02 e 06 + refor�o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.55896.39490",
+                    "idEngPro": "",
+                    "codificacao": "1193078",
+                    "nome": "Velcro Argola tr 04 fech  - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.53096.42760",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio velcro tr 04",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.1696.58270",
+                    "idEngPro": "",
+                    "codificacao": "1193079",
+                    "nome": "Velcro Gancho tr 04 fech - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.16560.44537",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio velcro gancho tr 04",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.11144.65150",
+                    "idEngPro": "",
+                    "codificacao": "1193060",
+                    "nome": "Tira 04 Fech. Tras/ Tira 03 Fechamento  - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.12192.45617",
+                        "idEngPro": "",
+                        "descricao": "Corte tira tras + tira fech",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.23120.43500",
+                    "idEngPro": "",
+                    "codificacao": "1193077",
+                    "nome": "Velcro Gancho tr 03 fech  - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.20320.20424",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio velcro gancho tr 03",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.33592.21736",
+                    "idEngPro": "",
+                    "descricao": "Costura velcros e plast (1� Etapa)",
+                    "sequencia": 40,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.58376.18788",
+                    "idEngPro": "",
+                    "descricao": "Costura velc e plast (1� Etapa)-Lib",
+                    "sequencia": 50,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.43456.12421",
+                    "idEngPro": "",
+                    "descricao": "Costura velc e plast(2�Etapa)FAR_02",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.48080.4316",
+                    "idEngPro": "",
+                    "descricao": "Costura velc e plast (1� Etapa)-FAR",
+                    "sequencia": 80,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.7328.24214",
+                    "idEngPro": "",
+                    "descricao": "Costura velc e plast(1�Etapa)FAR_02",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.8808.14790",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura (2� etapa)",
+                    "sequencia": 25,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.18672.43409",
+                    "idEngPro": "",
+                    "descricao": "Costura velc e plast(1�Etapa)FAR_01",
+                    "sequencia": 70,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.61856.3184",
+                "idEngPro": "",
+                "codificacao": "1193067",
+                "nome": "Tira 01 e 05 + Refor�o  - 11930",
+                "fabrica": "1015",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.45664.9464",
+                    "idEngPro": "",
+                    "codificacao": "1193068",
+                    "nome": "Refor�o tira 01 e 05 - 11930",
+                    "fabrica": "1015",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.49552.56520",
+                        "idEngPro": "",
+                        "codificacao": "1193069",
+                        "nome": "Aplica��o de cola no refor�o 01 e 05  - 11930",
+                        "fabrica": "1015",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.47872.63111",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.48152.41790",
+                            "idEngPro": "",
+                            "descricao": "Refor�o com cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.48432.58377",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.10192.59934",
+                        "idEngPro": "",
+                        "descricao": "Corte � fio ref tira 01+05 (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.58496.23659",
+                    "idEngPro": "",
+                    "descricao": "Recorte tira 01 e 05 + refor�o",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.59056.50695",
+                    "idEngPro": "",
+                    "descricao": "Bord. ref Tira 01 e 05 t�xti- 3 cab",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.60640.60560",
+                "idEngPro": "",
+                "codificacao": "1193066",
+                "nome": "Palmilha de Montagem  - 11930",
+                "fabrica": "1015",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [],
+                "processos": [
+                  {
+                    "id": "52860.7714.61688.37792",
+                    "idEngPro": "",
+                    "descricao": "Corte palm mont (Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.39776.20956",
+                "idEngPro": "",
+                "descricao": "Estoque Costura 2� Etapa",
+                "sequencia": 25,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.55328.6226",
+                "idEngPro": "",
+                "descricao": "Corte g�sp int/ex � fio (Sublim) BP",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.55440.25261",
+                "idEngPro": "",
+                "descricao": "Costura do cabedal(2� Etapa)-FAR_01",
+                "sequencia": 110,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.13064.46354",
+                "idEngPro": "",
+                "descricao": "Costura do cabedal(2� Etapa)-FAR_02",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.36056.38419",
+                "idEngPro": "",
+                "descricao": "Costura do cabedal  (2� Etapa)-REV",
+                "sequencia": 100,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.28224.9371",
+                "idEngPro": "",
+                "descricao": "Costura do cabedal  (2� Etapa)",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.32056.6817",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 40,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.32280.8694",
+                "idEngPro": "",
+                "descricao": "Costura do cabedal  (2� Etapa)-FAR",
+                "sequencia": 120,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.62608.22456",
+            "idEngPro": "",
+            "descricao": "Montagem Final",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": []
+          }
+        ]
+      }
+    ]
+  }
+]

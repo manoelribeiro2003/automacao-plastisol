@@ -1,0 +1,666 @@
+[
+  {
+    "id": "52860.7714.5408.32131",
+    "idEngPro": "",
+    "codigo": "54015",
+    "descricao": "RIDER SPACES TIRA TRASEIRA",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "02/2023",
+    "dataUltimaAlteracao": "30/09/2025 10:58:00",
+    "componentes": [
+      {
+        "id": "52860.7714.33408.50620",
+        "idEngPro": "",
+        "codificacao": "54015",
+        "nome": "Produto Pronto - 54015",
+        "fabrica": "7505",
+        "eventos": "0, A, B, C",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.31808.10709",
+            "idEngPro": "",
+            "codificacao": "5401577",
+            "nome": "Velcro Gancho - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.49616.24767",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho (VRS 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.58984.27649",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.16696.31176",
+            "idEngPro": "",
+            "codificacao": "5401560",
+            "nome": "Corte Tira Fech. Tras - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.36156.27148",
+                "idEngPro": "",
+                "descricao": "Corte tira (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.8616.49902",
+                "idEngPro": "",
+                "descricao": "Corte tira (VRS 11725)",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.27512.63146",
+            "idEngPro": "",
+            "codificacao": "5401555",
+            "nome": "Plastisol Ponteiras Tira 04 de Fechamento (Cart A+B+C)- 54015",
+            "fabrica": "7501",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.44284.26100",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.17116.36523",
+                "idEngPro": "",
+                "descricao": "Fabrica��o de etiqueta (Ex. 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.53876.56357",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.26304.19214",
+            "idEngPro": "",
+            "codificacao": "5401576",
+            "nome": "Velcro Argola - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.60848.60365",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.16160.57825",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola (VRS 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.33648.22756",
+            "idEngPro": "",
+            "descricao": "Recebimento/Armazenagem",
+            "sequencia": 30,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.11824.30747",
+            "idEngPro": "",
+            "descricao": "Costura tira+velcros (VRS 11725)",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.36696.3893",
+            "idEngPro": "",
+            "descricao": "Expedi��o",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.41740.36191",
+            "idEngPro": "",
+            "descricao": "Costura tira+velcros (VRS 11724)",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "52860.7714.5408.32131",
+    "idEngPro": "",
+    "codigo": "54015",
+    "descricao": "RIDER SPACES TIRA TRASEIRA",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "02/2023",
+    "dataUltimaAlteracao": "30/09/2025 10:58:00",
+    "componentes": [
+      {
+        "id": "52860.7714.33408.50620",
+        "idEngPro": "",
+        "codificacao": "54015",
+        "nome": "Produto Pronto - 54015",
+        "fabrica": "7505",
+        "eventos": "0, A, B, C",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.31808.10709",
+            "idEngPro": "",
+            "codificacao": "5401577",
+            "nome": "Velcro Gancho - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.49616.24767",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho (VRS 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.58984.27649",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.16696.31176",
+            "idEngPro": "",
+            "codificacao": "5401560",
+            "nome": "Corte Tira Fech. Tras - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.36156.27148",
+                "idEngPro": "",
+                "descricao": "Corte tira (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.8616.49902",
+                "idEngPro": "",
+                "descricao": "Corte tira (VRS 11725)",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.27512.63146",
+            "idEngPro": "",
+            "codificacao": "5401555",
+            "nome": "Plastisol Ponteiras Tira 04 de Fechamento (Cart A+B+C)- 54015",
+            "fabrica": "7501",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.44284.26100",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.17116.36523",
+                "idEngPro": "",
+                "descricao": "Fabrica��o de etiqueta (Ex. 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.53876.56357",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.26304.19214",
+            "idEngPro": "",
+            "codificacao": "5401576",
+            "nome": "Velcro Argola - 54015",
+            "fabrica": "7505",
+            "eventos": "0, A, B, C",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.60848.60365",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola (VRS 11724)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.12828.37264",
+                    "nome": "0"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.16160.57825",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola (VRS 11725)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.47124.32774",
+                    "nome": "A"
+                  },
+                  {
+                    "id": "52860.7714.3936.45901",
+                    "nome": "B"
+                  },
+                  {
+                    "id": "52860.7714.23372.24074",
+                    "nome": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.33648.22756",
+            "idEngPro": "",
+            "descricao": "Recebimento/Armazenagem",
+            "sequencia": 30,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.11824.30747",
+            "idEngPro": "",
+            "descricao": "Costura tira+velcros (VRS 11725)",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.36696.3893",
+            "idEngPro": "",
+            "descricao": "Expedi��o",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.47124.32774",
+                "nome": "A"
+              },
+              {
+                "id": "52860.7714.3936.45901",
+                "nome": "B"
+              },
+              {
+                "id": "52860.7714.23372.24074",
+                "nome": "C"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.41740.36191",
+            "idEngPro": "",
+            "descricao": "Costura tira+velcros (VRS 11724)",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.12828.37264",
+                "nome": "0"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,710 @@
+[
+  {
+    "id": "52860.7714.47040.48877",
+    "idEngPro": "",
+    "codigo": "54020",
+    "descricao": "RIDER SPACES TIRA TRASEIRA HIGH",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "11/2024\n",
+    "dataUltimaAlteracao": "28/10/2025 10:08:00",
+    "componentes": [
+      {
+        "id": "52860.7714.23552.33370",
+        "idEngPro": "",
+        "codificacao": "54020",
+        "nome": "Produto Pronto - 54020",
+        "fabrica": "7505",
+        "eventos": "0, A",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.36884.28692",
+            "idEngPro": "",
+            "codificacao": "5402055",
+            "nome": "Ponteira Plastisol (PARTICIPA��O) - 54020",
+            "fabrica": "7501",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.40092.14771",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.51320.36257",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.31016.46720",
+                "idEngPro": "",
+                "descricao": "Fab. de etiqueta (Exist. 12273)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.48240.14386",
+            "idEngPro": "",
+            "codificacao": "5402077",
+            "nome": "Velcro Argola - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.26304.8536",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.49376.13185",
+            "idEngPro": "",
+            "codificacao": "5402060",
+            "nome": "Tira Fechamento Traseira - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.13952.52635",
+                "idEngPro": "",
+                "descricao": "Corte tira",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.14200.14875",
+            "idEngPro": "",
+            "codificacao": "5402076",
+            "nome": "Velcro Gancho - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.20616.43033",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.56448.53806",
+            "idEngPro": "",
+            "descricao": "Costura tira traseiro+velcros",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.59232.12160",
+            "idEngPro": "",
+            "descricao": "Expedi��o",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.21024.31481",
+            "idEngPro": "",
+            "descricao": "Recebimento/Armazenagem",
+            "sequencia": 30,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "52860.7714.47040.48877",
+    "idEngPro": "",
+    "codigo": "54020",
+    "descricao": "RIDER SPACES TIRA TRASEIRA HIGH",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "11/2024\n",
+    "dataUltimaAlteracao": "28/10/2025 10:08:00",
+    "componentes": [
+      {
+        "id": "52860.7714.23552.33370",
+        "idEngPro": "",
+        "codificacao": "54020",
+        "nome": "Produto Pronto - 54020",
+        "fabrica": "7505",
+        "eventos": "0, A",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.36884.28692",
+            "idEngPro": "",
+            "codificacao": "5402055",
+            "nome": "Ponteira Plastisol (PARTICIPA��O) - 54020",
+            "fabrica": "7501",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.40092.14771",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.51320.36257",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.31016.46720",
+                "idEngPro": "",
+                "descricao": "Fab. de etiqueta (Exist. 12273)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.48240.14386",
+            "idEngPro": "",
+            "codificacao": "5402077",
+            "nome": "Velcro Argola - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.26304.8536",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.49376.13185",
+            "idEngPro": "",
+            "codificacao": "5402060",
+            "nome": "Tira Fechamento Traseira - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.13952.52635",
+                "idEngPro": "",
+                "descricao": "Corte tira",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.14200.14875",
+            "idEngPro": "",
+            "codificacao": "5402076",
+            "nome": "Velcro Gancho - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.20616.43033",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.56448.53806",
+            "idEngPro": "",
+            "descricao": "Costura tira traseiro+velcros",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.59232.12160",
+            "idEngPro": "",
+            "descricao": "Expedi��o",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.21024.31481",
+            "idEngPro": "",
+            "descricao": "Recebimento/Armazenagem",
+            "sequencia": 30,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "52860.7714.47040.48877",
+    "idEngPro": "",
+    "codigo": "54020",
+    "descricao": "RIDER SPACES TIRA TRASEIRA HIGH",
+    "fabrica": "7506",
+    "status": "Producao",
+    "inicioProducaoModelo": "11/2024\n",
+    "dataUltimaAlteracao": "28/10/2025 10:08:00",
+    "componentes": [
+      {
+        "id": "52860.7714.23552.33370",
+        "idEngPro": "",
+        "codificacao": "54020",
+        "nome": "Produto Pronto - 54020",
+        "fabrica": "7505",
+        "eventos": "0, A",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.36884.28692",
+            "idEngPro": "",
+            "codificacao": "5402055",
+            "nome": "Ponteira Plastisol (PARTICIPA��O) - 54020",
+            "fabrica": "7501",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.40092.14771",
+                "idEngPro": "",
+                "descricao": "Estocagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.51320.36257",
+                "idEngPro": "",
+                "descricao": "Recebimento/Armazenagem",
+                "sequencia": 30,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.31016.46720",
+                "idEngPro": "",
+                "descricao": "Fab. de etiqueta (Exist. 12273)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.48240.14386",
+            "idEngPro": "",
+            "codificacao": "5402077",
+            "nome": "Velcro Argola - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.26304.8536",
+                "idEngPro": "",
+                "descricao": "Corte velcro argola",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.49376.13185",
+            "idEngPro": "",
+            "codificacao": "5402060",
+            "nome": "Tira Fechamento Traseira - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.13952.52635",
+                "idEngPro": "",
+                "descricao": "Corte tira",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.14200.14875",
+            "idEngPro": "",
+            "codificacao": "5402076",
+            "nome": "Velcro Gancho - 54020",
+            "fabrica": "7505",
+            "eventos": "0, A",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.20616.43033",
+                "idEngPro": "",
+                "descricao": "Corte velcro gancho",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": [
+                  {
+                    "id": "52860.7714.20608.5936",
+                    "nome": "0"
+                  },
+                  {
+                    "id": "52860.7714.5504.38928",
+                    "nome": "A"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.56448.53806",
+            "idEngPro": "",
+            "descricao": "Costura tira traseiro+velcros",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.59232.12160",
+            "idEngPro": "",
+            "descricao": "Expedi��o",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.21024.31481",
+            "idEngPro": "",
+            "descricao": "Recebimento/Armazenagem",
+            "sequencia": 30,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": [
+              {
+                "id": "52860.7714.20608.5936",
+                "nome": "0"
+              },
+              {
+                "id": "52860.7714.5504.38928",
+                "nome": "A"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

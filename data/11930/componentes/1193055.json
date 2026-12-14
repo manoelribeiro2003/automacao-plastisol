@@ -1,0 +1,29 @@
+{
+  "id": "52860.7714.39608.36771",
+  "idEngPro": "",
+  "codificacao": "1193055",
+  "nome": "Plastisol Ponteiras Tira 03 de Fechamento (Exist. 82656) - 11930",
+  "fabrica": "7501",
+  "eventos": "0",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.57344.37076",
+      "idEngPro": "",
+      "descricao": "Fabrica��o de etiqueta (Ex.: 11724)",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.57344.19558",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    }
+  ]
+}

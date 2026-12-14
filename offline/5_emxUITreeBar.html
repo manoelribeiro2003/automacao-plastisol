@@ -1,0 +1,125 @@
+<html><head>
+ <script language="Javascript">
+function loadStructure()
+{
+   var passedParam = document.emxform.structure_param.options[document.emxform.structure_param.selectedIndex].value;
+   var structureMenuName =document.emxform.structureMenuName.value;
+   var objTreeBarFrame = top.findFrame(top, "emxUITreeBar");
+    if (objTreeBarFrame) {
+        var strURL="emxTreeBar.jsp?objectId=52860.7714.4544.26571&rootStructureId=52860.7714.4544.26571&treemode=structure&structureTreeName="+structureMenuName+"&emxSuiteDirectory=programcentral&suiteKey=null&selectedStructure="+passedParam;
+        objTreeBarFrame.location.href=strURL;
+    }
+
+}
+
+function toggleTop(stValue)
+{
+
+ top.objStructureTree.structureMode=stValue;
+}
+
+</script>
+
+
+    <title>TreeBar</title>
+    
+<script language="JavaScript" type="text/javascript">
+function getTopAccessFrame() {
+    var oTop = this;
+    while(oTop && oTop.parent != oTop && oTop.name != "mxPortletContent" ){
+        try{
+            var doc = oTop.parent.test = "temp";
+        }catch(e){
+            break;
+        }
+
+        oTop = oTop.parent;
+    }
+    
+    try{
+    	while(oTop.name != "mxPortletContent" && oTop.opener && oTop.opener.top){
+    		var docOpenerTop = oTop.opener.top.test = "temp";
+        	oTop = oTop.opener.top
+    	}
+	}catch(e){
+	
+	}
+	    
+    return oTop;
+}
+
+var topAccessFrame = getTopAccessFrame();
+if(typeof topAccessFrame.emxUIConstants != "object"){
+    document.write("<scri" + "pt language=\"JavaScript\" type=\"text/javascript\" src=\"../common/emxUIConstantsJavaScriptInclude.jsp\"></scr" + "ipt>");
+    //alert(location.href);
+}else{
+    var emxUIConstants = topAccessFrame.emxUIConstants;
+}
+
+</script>
+<script language="javascript" src="../common/scripts/emxUIConstants.js"></script>
+<script language="javascript" src="../common/scripts/emxUICore.js"></script>
+<script language="javascript" src="../common/scripts/emxUICoreMenu.js"></script>
+<script language="javascript">
+  addStyleSheet('emxUICalendar');
+</script><link rel="stylesheet" type="text/css" href="../common/styles/emxUICalendar.css">
+
+    
+
+
+<script type="text/javascript">
+
+  addStyleSheet("emxUIDetailsTree");
+
+</script><link rel="stylesheet" type="text/css" href="../common/styles/emxUIDetailsTree.css">
+
+<script>
+top.objStructureTree.selectedStructure="null";
+top.objStructureTree.menuName="";
+top.objStructureTree.structureMode="details";
+
+</script></head>
+
+<body class="treeBar" marginwidth="0" marginheight="0">
+<form name="emxform">
+<table border="0" width="100%">
+    <tbody><tr>
+        <td></td><td align="right" valign="top">
+        <a href="emxTreeInnerFrame.jsp?rootStructureId=52860.7714.4544.26571&amp;treeaction=refresh&amp;treemode=structure&amp;structureLoaded=true&amp;objectId=52860.7714.4544.26571&amp;emxSuiteDirectory=programcentral&amp;selectedStructure=null&amp;mode=replace&amp;structureTreeName=" target="emxUITreeFrame" onclick="javascript:toggleTop(&quot;structure&quot;);"></a></td>
+    </tr>
+</tbody></table>
+<input type="hidden" name="structureMenuName" value="">
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="javascript" src="/v6r2011x/common/scripts/emxUIModal.js"></script>
+<script language="Javascript">  
+
+</script>
+
+
+
+
+<script language="JavaScript">
+
+    var DisplayErrorMsg = "";
+
+</script>
+
+
+
+
+
+</body></html>

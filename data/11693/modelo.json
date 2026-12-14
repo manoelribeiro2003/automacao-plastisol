@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "52860.7714.6664.48459",
+    "idEngPro": "",
+    "codigo": "11693",
+    "descricao": "RIDER R NEXT CARTEL AD",
+    "fabrica": "7001",
+    "status": "Prototipo Liberado",
+    "inicioProducaoModelo": "04/2021",
+    "dataUltimaAlteracao": "21/04/2026 08:21:00",
+    "componentes": [
+      {
+        "id": "52860.7714.63072.51063",
+        "idEngPro": "",
+        "codificacao": "11693",
+        "nome": "Produto pronto  - 11693",
+        "fabrica": "7001",
+        "eventos": "0",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Nao Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.48832.29855",
+            "idEngPro": "",
+            "codificacao": "1169315",
+            "nome": "Palmilha EVA injetada  - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.17424.49647",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola EVA (IP 11321)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.25304.44547",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.21032.34976",
+            "idEngPro": "",
+            "codificacao": "1169386",
+            "nome": "Sola injetada - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.1176.39250",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.9272.29964",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola (IP 11321)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.51360.35982",
+            "idEngPro": "",
+            "codificacao": "1169360",
+            "nome": "Cabedal costurado (3� Etapa)  - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.63552.6189",
+                "idEngPro": "",
+                "codificacao": "1169357",
+                "nome": "Refor�o g�spea 01 interno  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.44796.14643",
+                    "idEngPro": "",
+                    "codificacao": "1169358",
+                    "nome": "Aplic de cola em metros refor�o g�sp 01 interno  - 11693",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.50112.57796",
+                        "idEngPro": "",
+                        "descricao": "Aplica��o de cola em metros",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.13980.27002",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem ",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.26024.49088",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.21600.19597",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.26016.41272",
+                    "idEngPro": "",
+                    "descricao": "Corte refor�o g�sp 01 int (Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.31888.54245",
+                "idEngPro": "",
+                "codificacao": "1169301",
+                "nome": "G�spea costurada  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.4952.64587",
+                    "idEngPro": "",
+                    "codificacao": "1169366",
+                    "nome": "Refor�o g�spea 02 interno - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.3340.26209",
+                        "idEngPro": "",
+                        "codificacao": "1169369",
+                        "nome": "Aplic de cola em metros refor�o g�sp 02 int - 11693",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.50104.13127",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem ",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.62148.16779",
+                            "idEngPro": "",
+                            "descricao": "Aplica��o de cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.26016.64996",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.62664.20811",
+                        "idEngPro": "",
+                        "descricao": "Corte refor�o g�sp 02 int (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.28592.27662",
+                        "idEngPro": "",
+                        "descricao": "Estoque Planificada",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.8572.4196",
+                    "idEngPro": "",
+                    "codificacao": "1169367",
+                    "nome": "Refor�o g�spea 02 externo - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.4020.59522",
+                        "idEngPro": "",
+                        "codificacao": "1169369",
+                        "nome": "Aplica��o de cola em metro refor�o g�spea 02 ext  - 11693",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.61100.24461",
+                            "idEngPro": "",
+                            "descricao": "Aplica��o de cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.11772.6244",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem ",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.36436.27479",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.41880.58707",
+                        "idEngPro": "",
+                        "descricao": "Corte refor�o g�sp 02 ext (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.5748.26375",
+                        "idEngPro": "",
+                        "descricao": "Estoque Planificada",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.38536.61210",
+                    "idEngPro": "",
+                    "descricao": "Serig da g�spea (2T)",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.48848.56267",
+                    "idEngPro": "",
+                    "descricao": "Cost planific g�spea+refor�os 02",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.51064.42692",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa ",
+                    "sequencia": 35,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.28224.33280",
+                    "idEngPro": "",
+                    "descricao": "Corte � fio da g�spea (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.40752.31574",
+                    "idEngPro": "",
+                    "descricao": "Estoque Planificada",
+                    "sequencia": 25,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.10680.63091",
+                "idEngPro": "",
+                "codificacao": "1169359",
+                "nome": "Refor�o g�spea 01 externo  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.1264.57841",
+                    "idEngPro": "",
+                    "codificacao": "1169358",
+                    "nome": "Aplica��o de cola em metro refor�o g�spea 01 externo - 11693",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.60072.41631",
+                        "idEngPro": "",
+                        "descricao": "Aplica��o de cola em metros",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.11896.26265",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.23940.19090",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem ",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.58272.38385",
+                    "idEngPro": "",
+                    "descricao": "Corte refor�o g�sp 01 ext (Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.61760.19125",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.16964.5191",
+                "idEngPro": "",
+                "codificacao": "1169304",
+                "nome": "Cabedal costurado (2� Etapa)  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.24532.9568",
+                    "idEngPro": "",
+                    "codificacao": "1169364",
+                    "nome": "Cabedal costurado (1� Etapa) - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.10496.28857",
+                        "idEngPro": "",
+                        "codificacao": "1169353",
+                        "nome": "Plastisol Ponteiras Traseira - 11693",
+                        "fabrica": "7501",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.22924.25994",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.59888.31203",
+                            "idEngPro": "",
+                            "descricao": "Fabric�o de etiqueta - Exis. 11162C",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.18888.13510",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.42116.21730",
+                        "idEngPro": "",
+                        "codificacao": "1169355",
+                        "nome": "Plastisol Ponterias Frontal - 11693",
+                        "fabrica": "7501",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.33660.40062",
+                            "idEngPro": "",
+                            "descricao": "Fabric�o de etiqueta - Exis. 11162C",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.49868.7803",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.25204.26254",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.30208.42955",
+                        "idEngPro": "",
+                        "codificacao": "1169349",
+                        "nome": "Tira 05 fechamento - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.46848.19406",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.4864.59364",
+                            "idEngPro": "",
+                            "descricao": "Corte tira 05 fechamento",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.10304.50782",
+                        "idEngPro": "",
+                        "codificacao": "1169322",
+                        "nome": "Enfeite Tira 03 injetado - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.19060.31527",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.20060.20664",
+                            "idEngPro": "",
+                            "descricao": "Inje��o Enfeite (IP 11321)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.33120.24566",
+                        "idEngPro": "",
+                        "codificacao": "1169379",
+                        "nome": "Velcro Gancho 01 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.58912.14673",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.63328.7593",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 01 gancho",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.58272.57775",
+                        "idEngPro": "",
+                        "codificacao": "1169376",
+                        "nome": "Velcro Argola 02 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.59992.49321",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 02 argola",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.23392.26182",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.64852.23337",
+                        "idEngPro": "",
+                        "codificacao": "1169378",
+                        "nome": "Velcro Argola 01 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.38804.8215",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 01 argola",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.10972.30213",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.20784.22498",
+                        "idEngPro": "",
+                        "codificacao": "1169365",
+                        "nome": "Tira 03 traseira  - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.42312.64401",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.13588.40785",
+                            "idEngPro": "",
+                            "descricao": "Corte tira traseira",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.31576.23319",
+                        "idEngPro": "",
+                        "codificacao": "1169377",
+                        "nome": "Velcro Gancho 02 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.48224.35907",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.19280.23172",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 02 gancho",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.36188.14360",
+                        "idEngPro": "",
+                        "descricao": "Costura cabedal - 1� Etapa",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.1160.56796",
+                        "idEngPro": "",
+                        "descricao": "Estoque Costura 2� Etapa",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.60224.5615",
+                    "idEngPro": "",
+                    "codificacao": "1169354",
+                    "nome": "Tiras 01 int/06 ext e 02 int/04 ext - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.5024.51142",
+                        "idEngPro": "",
+                        "descricao": "Estoque Costura 2� Etapa",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.20480.45386",
+                        "idEngPro": "",
+                        "descricao": "Corte postes front e tras int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.42712.54727",
+                    "idEngPro": "",
+                    "codificacao": "1169330",
+                    "nome": "Passador traseiro int/ext injetado - 11693",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.41672.24536",
+                        "idEngPro": "",
+                        "descricao": "Recebimento / Armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.51480.5763",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo traseiro int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.18192.2282",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.60081.1123",
+                    "idEngPro": "",
+                    "codificacao": "1169324",
+                    "nome": "Passador frontal injetado (TRANCAR CANAL TRI�NGULO) - 11693",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.43728.45613",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.54672.62506",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo frontal interno",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.16432.33819",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.38228.59695",
+                    "idEngPro": "",
+                    "descricao": "Cost cabedal - 2� Etapa",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.12728.59214",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.35184.10397",
+                "idEngPro": "",
+                "descricao": "Cost cabedal - 3� Etapa",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.5568.32991",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.39588.46766",
+            "idEngPro": "",
+            "descricao": "Estocagem",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.46656.6338",
+            "idEngPro": "",
+            "descricao": "Pintura DEGRAD�/Montagem",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.50273.2978",
+            "idEngPro": "",
+            "descricao": "Pintura/Montagem (� USAR)",
+            "sequencia": 23,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.18464.36619",
+            "idEngPro": "",
+            "descricao": "Montagem Final",
+            "sequencia": 22,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.17088.45623",
+            "idEngPro": "",
+            "descricao": "Pintura da Sola Degrad�",
+            "sequencia": 21,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "52860.7714.6664.48459",
+    "idEngPro": "",
+    "codigo": "11693",
+    "descricao": "RIDER R NEXT CARTEL AD",
+    "fabrica": "7001",
+    "status": "Prototipo Liberado",
+    "inicioProducaoModelo": "04/2021",
+    "dataUltimaAlteracao": "21/04/2026 08:21:00",
+    "componentes": [
+      {
+        "id": "52860.7714.63072.51063",
+        "idEngPro": "",
+        "codificacao": "11693",
+        "nome": "Produto pronto  - 11693",
+        "fabrica": "7001",
+        "eventos": "0",
+        "versaoMockup": "",
+        "desconsideraTempoCiclo": false,
+        "status": "Escala Nao Liberado",
+        "componentes": [
+          {
+            "id": "52860.7714.48832.29855",
+            "idEngPro": "",
+            "codificacao": "1169315",
+            "nome": "Palmilha EVA injetada  - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.17424.49647",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola EVA (IP 11321)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.25304.44547",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.21032.34976",
+            "idEngPro": "",
+            "codificacao": "1169386",
+            "nome": "Sola injetada - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [],
+            "processos": [
+              {
+                "id": "52860.7714.1176.39250",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.9272.29964",
+                "idEngPro": "",
+                "descricao": "Inje��o da sola (IP 11321)",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              }
+            ]
+          },
+          {
+            "id": "52860.7714.51360.35982",
+            "idEngPro": "",
+            "codificacao": "1169360",
+            "nome": "Cabedal costurado (3� Etapa)  - 11693",
+            "fabrica": "7001",
+            "eventos": "0",
+            "versaoMockup": "",
+            "desconsideraTempoCiclo": false,
+            "status": "Escala Liberado",
+            "componentes": [
+              {
+                "id": "52860.7714.63552.6189",
+                "idEngPro": "",
+                "codificacao": "1169357",
+                "nome": "Refor�o g�spea 01 interno  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.44796.14643",
+                    "idEngPro": "",
+                    "codificacao": "1169358",
+                    "nome": "Aplic de cola em metros refor�o g�sp 01 interno  - 11693",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.50112.57796",
+                        "idEngPro": "",
+                        "descricao": "Aplica��o de cola em metros",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.13980.27002",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem ",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.26024.49088",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.21600.19597",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.26016.41272",
+                    "idEngPro": "",
+                    "descricao": "Corte refor�o g�sp 01 int (Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.31888.54245",
+                "idEngPro": "",
+                "codificacao": "1169301",
+                "nome": "G�spea costurada  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.4952.64587",
+                    "idEngPro": "",
+                    "codificacao": "1169366",
+                    "nome": "Refor�o g�spea 02 interno - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.3340.26209",
+                        "idEngPro": "",
+                        "codificacao": "1169369",
+                        "nome": "Aplic de cola em metros refor�o g�sp 02 int - 11693",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.50104.13127",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem ",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.62148.16779",
+                            "idEngPro": "",
+                            "descricao": "Aplica��o de cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.26016.64996",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.62664.20811",
+                        "idEngPro": "",
+                        "descricao": "Corte refor�o g�sp 02 int (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.28592.27662",
+                        "idEngPro": "",
+                        "descricao": "Estoque Planificada",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.8572.4196",
+                    "idEngPro": "",
+                    "codificacao": "1169367",
+                    "nome": "Refor�o g�spea 02 externo - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.4020.59522",
+                        "idEngPro": "",
+                        "codificacao": "1169369",
+                        "nome": "Aplica��o de cola em metro refor�o g�spea 02 ext  - 11693",
+                        "fabrica": "7505",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.61100.24461",
+                            "idEngPro": "",
+                            "descricao": "Aplica��o de cola em metros",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.11772.6244",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem ",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.36436.27479",
+                            "idEngPro": "",
+                            "descricao": "Expedi��o",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.41880.58707",
+                        "idEngPro": "",
+                        "descricao": "Corte refor�o g�sp 02 ext (Atom)",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.5748.26375",
+                        "idEngPro": "",
+                        "descricao": "Estoque Planificada",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.38536.61210",
+                    "idEngPro": "",
+                    "descricao": "Serig da g�spea (2T)",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.48848.56267",
+                    "idEngPro": "",
+                    "descricao": "Cost planific g�spea+refor�os 02",
+                    "sequencia": 30,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.51064.42692",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa ",
+                    "sequencia": 35,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.28224.33280",
+                    "idEngPro": "",
+                    "descricao": "Corte � fio da g�spea (BP)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.40752.31574",
+                    "idEngPro": "",
+                    "descricao": "Estoque Planificada",
+                    "sequencia": 25,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.10680.63091",
+                "idEngPro": "",
+                "codificacao": "1169359",
+                "nome": "Refor�o g�spea 01 externo  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.1264.57841",
+                    "idEngPro": "",
+                    "codificacao": "1169358",
+                    "nome": "Aplica��o de cola em metro refor�o g�spea 01 externo - 11693",
+                    "fabrica": "7505",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.60072.41631",
+                        "idEngPro": "",
+                        "descricao": "Aplica��o de cola em metros",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.11896.26265",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.23940.19090",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem ",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.58272.38385",
+                    "idEngPro": "",
+                    "descricao": "Corte refor�o g�sp 01 ext (Atom)",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.61760.19125",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              },
+              {
+                "id": "52860.7714.16964.5191",
+                "idEngPro": "",
+                "codificacao": "1169304",
+                "nome": "Cabedal costurado (2� Etapa)  - 11693",
+                "fabrica": "7001",
+                "eventos": "0",
+                "versaoMockup": "",
+                "desconsideraTempoCiclo": false,
+                "status": "Escala Liberado",
+                "componentes": [
+                  {
+                    "id": "52860.7714.24532.9568",
+                    "idEngPro": "",
+                    "codificacao": "1169364",
+                    "nome": "Cabedal costurado (1� Etapa) - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [
+                      {
+                        "id": "52860.7714.10496.28857",
+                        "idEngPro": "",
+                        "codificacao": "1169353",
+                        "nome": "Plastisol Ponteiras Traseira - 11693",
+                        "fabrica": "7501",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.22924.25994",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.59888.31203",
+                            "idEngPro": "",
+                            "descricao": "Fabric�o de etiqueta - Exis. 11162C",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.18888.13510",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.42116.21730",
+                        "idEngPro": "",
+                        "codificacao": "1169355",
+                        "nome": "Plastisol Ponterias Frontal - 11693",
+                        "fabrica": "7501",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.33660.40062",
+                            "idEngPro": "",
+                            "descricao": "Fabric�o de etiqueta - Exis. 11162C",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.49868.7803",
+                            "idEngPro": "",
+                            "descricao": "Recebimento/Armazenagem",
+                            "sequencia": 30,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.25204.26254",
+                            "idEngPro": "",
+                            "descricao": "Estocagem",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.30208.42955",
+                        "idEngPro": "",
+                        "codificacao": "1169349",
+                        "nome": "Tira 05 fechamento - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.46848.19406",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.4864.59364",
+                            "idEngPro": "",
+                            "descricao": "Corte tira 05 fechamento",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.10304.50782",
+                        "idEngPro": "",
+                        "codificacao": "1169322",
+                        "nome": "Enfeite Tira 03 injetado - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.19060.31527",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.20060.20664",
+                            "idEngPro": "",
+                            "descricao": "Inje��o Enfeite (IP 11321)",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.33120.24566",
+                        "idEngPro": "",
+                        "codificacao": "1169379",
+                        "nome": "Velcro Gancho 01 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.58912.14673",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.63328.7593",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 01 gancho",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.58272.57775",
+                        "idEngPro": "",
+                        "codificacao": "1169376",
+                        "nome": "Velcro Argola 02 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.59992.49321",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 02 argola",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.23392.26182",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.64852.23337",
+                        "idEngPro": "",
+                        "codificacao": "1169378",
+                        "nome": "Velcro Argola 01 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.38804.8215",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 01 argola",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.10972.30213",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.20784.22498",
+                        "idEngPro": "",
+                        "codificacao": "1169365",
+                        "nome": "Tira 03 traseira  - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.42312.64401",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.13588.40785",
+                            "idEngPro": "",
+                            "descricao": "Corte tira traseira",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "52860.7714.31576.23319",
+                        "idEngPro": "",
+                        "codificacao": "1169377",
+                        "nome": "Velcro Gancho 02 - 11693",
+                        "fabrica": "7001",
+                        "eventos": "0",
+                        "versaoMockup": "",
+                        "desconsideraTempoCiclo": false,
+                        "status": "Escala Liberado",
+                        "componentes": [],
+                        "processos": [
+                          {
+                            "id": "52860.7714.48224.35907",
+                            "idEngPro": "",
+                            "descricao": "Estoque Costura 1� Etapa",
+                            "sequencia": 20,
+                            "desconsideraTempoCiclo": "TRUE",
+                            "eventos": []
+                          },
+                          {
+                            "id": "52860.7714.19280.23172",
+                            "idEngPro": "",
+                            "descricao": "Corte � fio velcro 02 gancho",
+                            "sequencia": 10,
+                            "desconsideraTempoCiclo": "FALSE",
+                            "eventos": []
+                          }
+                        ]
+                      }
+                    ],
+                    "processos": [
+                      {
+                        "id": "52860.7714.36188.14360",
+                        "idEngPro": "",
+                        "descricao": "Costura cabedal - 1� Etapa",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.1160.56796",
+                        "idEngPro": "",
+                        "descricao": "Estoque Costura 2� Etapa",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.60224.5615",
+                    "idEngPro": "",
+                    "codificacao": "1169354",
+                    "nome": "Tiras 01 int/06 ext e 02 int/04 ext - 11693",
+                    "fabrica": "7001",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.5024.51142",
+                        "idEngPro": "",
+                        "descricao": "Estoque Costura 2� Etapa",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.20480.45386",
+                        "idEngPro": "",
+                        "descricao": "Corte postes front e tras int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.42712.54727",
+                    "idEngPro": "",
+                    "codificacao": "1169330",
+                    "nome": "Passador traseiro int/ext injetado - 11693",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.41672.24536",
+                        "idEngPro": "",
+                        "descricao": "Recebimento / Armazenamento",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.51480.5763",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo traseiro int/ext",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.18192.2282",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  },
+                  {
+                    "id": "52860.7714.60081.1123",
+                    "idEngPro": "",
+                    "codificacao": "1169324",
+                    "nome": "Passador frontal injetado (TRANCAR CANAL TRI�NGULO) - 11693",
+                    "fabrica": "7503",
+                    "eventos": "0",
+                    "versaoMockup": "",
+                    "desconsideraTempoCiclo": false,
+                    "status": "Escala Liberado",
+                    "componentes": [],
+                    "processos": [
+                      {
+                        "id": "52860.7714.43728.45613",
+                        "idEngPro": "",
+                        "descricao": "Expedi��o",
+                        "sequencia": 20,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.54672.62506",
+                        "idEngPro": "",
+                        "descricao": "Inje��o do elo frontal interno",
+                        "sequencia": 10,
+                        "desconsideraTempoCiclo": "FALSE",
+                        "eventos": []
+                      },
+                      {
+                        "id": "52860.7714.16432.33819",
+                        "idEngPro": "",
+                        "descricao": "Recebimento/Armazenagem",
+                        "sequencia": 30,
+                        "desconsideraTempoCiclo": "TRUE",
+                        "eventos": []
+                      }
+                    ]
+                  }
+                ],
+                "processos": [
+                  {
+                    "id": "52860.7714.38228.59695",
+                    "idEngPro": "",
+                    "descricao": "Cost cabedal - 2� Etapa",
+                    "sequencia": 10,
+                    "desconsideraTempoCiclo": "FALSE",
+                    "eventos": []
+                  },
+                  {
+                    "id": "52860.7714.12728.59214",
+                    "idEngPro": "",
+                    "descricao": "Estoque Costura 3� Etapa",
+                    "sequencia": 20,
+                    "desconsideraTempoCiclo": "TRUE",
+                    "eventos": []
+                  }
+                ]
+              }
+            ],
+            "processos": [
+              {
+                "id": "52860.7714.35184.10397",
+                "idEngPro": "",
+                "descricao": "Cost cabedal - 3� Etapa",
+                "sequencia": 10,
+                "desconsideraTempoCiclo": "FALSE",
+                "eventos": []
+              },
+              {
+                "id": "52860.7714.5568.32991",
+                "idEngPro": "",
+                "descricao": "Estoque Montagem",
+                "sequencia": 20,
+                "desconsideraTempoCiclo": "TRUE",
+                "eventos": []
+              }
+            ]
+          }
+        ],
+        "processos": [
+          {
+            "id": "52860.7714.39588.46766",
+            "idEngPro": "",
+            "descricao": "Estocagem",
+            "sequencia": 20,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.46656.6338",
+            "idEngPro": "",
+            "descricao": "Pintura DEGRAD�/Montagem",
+            "sequencia": 10,
+            "desconsideraTempoCiclo": "FALSE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.50273.2978",
+            "idEngPro": "",
+            "descricao": "Pintura/Montagem (� USAR)",
+            "sequencia": 23,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.18464.36619",
+            "idEngPro": "",
+            "descricao": "Montagem Final",
+            "sequencia": 22,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          },
+          {
+            "id": "52860.7714.17088.45623",
+            "idEngPro": "",
+            "descricao": "Pintura da Sola Degrad�",
+            "sequencia": 21,
+            "desconsideraTempoCiclo": "TRUE",
+            "eventos": []
+          }
+        ]
+      }
+    ]
+  }
+]

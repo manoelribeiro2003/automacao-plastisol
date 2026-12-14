@@ -1,0 +1,37 @@
+{
+  "id": "52860.7714.39824.65072",
+  "idEngPro": "",
+  "codificacao": "1172455",
+  "nome": "Plastisol Ponteiras + Cart A/B - 11724",
+  "fabrica": "7501",
+  "eventos": "0, A, B",
+  "versaoMockup": "",
+  "desconsideraTempoCiclo": false,
+  "status": "Escala Liberado",
+  "processos": [
+    {
+      "id": "52860.7714.39728.36283",
+      "idEngPro": "",
+      "descricao": "Fab. de etiqueta - Exist. 82137",
+      "sequencia": 10,
+      "desconsideraTempoCiclo": "FALSE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.51536.26675",
+      "idEngPro": "",
+      "descricao": "Recebimento/Armazenagem",
+      "sequencia": 30,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    },
+    {
+      "id": "52860.7714.11448.59299",
+      "idEngPro": "",
+      "descricao": "Estocagem",
+      "sequencia": 20,
+      "desconsideraTempoCiclo": "TRUE",
+      "eventos": []
+    }
+  ]
+}

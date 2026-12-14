@@ -1,0 +1,210 @@
+<html><head>
+<title>PRO-475379</title>
+
+
+<script language="JavaScript" type="text/javascript">
+function getTopAccessFrame() {
+    var oTop = this;
+    while(oTop && oTop.parent != oTop && oTop.name != "mxPortletContent" ){
+        try{
+            var doc = oTop.parent.test = "temp";
+        }catch(e){
+            break;
+        }
+
+        oTop = oTop.parent;
+    }
+    
+    try{
+    	while(oTop.name != "mxPortletContent" && oTop.opener && oTop.opener.top){
+    		var docOpenerTop = oTop.opener.top.test = "temp";
+        	oTop = oTop.opener.top
+    	}
+	}catch(e){
+	
+	}
+	    
+    return oTop;
+}
+
+var topAccessFrame = getTopAccessFrame();
+if(typeof topAccessFrame.emxUIConstants != "object"){
+    document.write("<scri" + "pt language=\"JavaScript\" type=\"text/javascript\" src=\"../common/emxUIConstantsJavaScriptInclude.jsp\"></scr" + "ipt>");
+    //alert(location.href);
+}else{
+    var emxUIConstants = topAccessFrame.emxUIConstants;
+}
+
+</script><script language="JavaScript" type="text/javascript" src="../common/emxUIConstantsJavaScriptInclude.jsp"></script>
+<script language="javascript" src="../common/scripts/emxUIConstants.js"></script>
+<script language="javascript" src="../common/scripts/emxUICore.js"></script>
+<script language="javascript" src="../common/scripts/emxUICoreMenu.js"></script>
+<script language="javascript">
+  addStyleSheet('emxUICalendar');
+</script><link rel="stylesheet" type="text/css" href="../common/styles/emxUICalendar.css">
+
+<script src="scripts/emxClientSideInfo.js" type="text/javascript"></script>
+
+
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script language="javascript" src="/v6r2011x/common/scripts/emxUIModal.js"></script>
+<script language="Javascript">  
+
+</script>
+
+
+
+
+<script language="JavaScript">
+
+    var DisplayErrorMsg = "";
+
+</script>
+
+
+
+
+<script language="javascript" src="scripts/emxUIObjMgr.js"></script>
+<script language="javascript" src="scripts/emxUINavBar.js"></script>
+<script language="javascript" src="scripts/emxUIModal.js"></script>
+<script language="javascript" src="scripts/emxUIUtility.js"></script>
+
+<script language="javascript" src="scripts/emxUICoreTree.js"></script>
+<script language="javascript" src="scripts/emxUIHistoryTree.js"></script>
+<script language="javascript" src="scripts/emxUIDetailsTree.js"></script>
+<script language="javascript" src="scripts/emxUIStructureTree.js"></script>
+<script language="javascript" src="scripts/emxUITreeUtil.js"></script>
+
+<script type="text/javascript" src="scripts/emxUIConstants.js"></script>
+<script type="text/javascript" src="scripts/emxUICore.js"></script>
+<script type="text/javascript" src="scripts/emxUICoreMenu.js"></script>
+<script src="scripts/emxUIUtility.js" type="text/javascript"></script>
+<script src="scripts/emxUIPopups.js" type="text/javascript"></script>
+<script src="scripts/emxUIToolbar.js" type="text/javascript"></script>
+<script src="scripts/emxUIModal.js" type="text/javascript"></script>
+<script language="Javascript">
+    var tempTree = new emxUIDetailsTree;
+    var objDetailsTree = tempTree;
+    var objStructureTree = new emxUIStructureTree;
+    objStructureTree.structureMode="details";
+    objStructureTree.menuName="";
+    objStructureTree.selectedStructure="";
+
+
+</script>
+<script language="Javascript">
+       if(top.objStructureTree){
+            top.objStructureTree.clear();
+            objStructureTree.clear();
+            top.objStructureTree.structureMode="";
+            top.objStructureTree.menuName="";
+            top.objStructureTree.selectedStructure="";
+            top.objStructureTree.root=null;
+        }
+       </script><script language="javascript">
+
+var topNavigatorFrame = findFrame(top, "topFrame");
+var contentFrame = findFrame(top, "content");
+var strFrameInfo = "";
+// If there is a top level Frame "topFrame" or "content" frame, then do not add "content" frame.
+if (topNavigatorFrame || contentFrame)
+{
+    strFrameInfo = "";
+    strFrameInfo="<frameset rows=\"*,0\" frameborder=\"no\" framespacing=\"0\" >";
+    strFrameInfo+="<frame name=\"treeContent\" src=\"emxTreeFrame.jsp?emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" marginwidth=\"0\" marginheight=\"0\" frameborder=\"no\"/>";
+    strFrameInfo+="<frame name=\"hiddenTreeContentFrame\" noresize src=\"emxBlank.jsp\" scrolling=\"no\" marginheight=\"0\" marginwidth=\"0\" frameborder=\"0\"/>";
+    strFrameInfo+="</frameset>";
+} else {
+
+    strFrameInfo = "";
+    strFrameInfo="<frameset rows=\"*,0,0\" frameborder=\"no\" framespacing=\"0\">";
+    strFrameInfo+="<frame name=\"content\" src=\"emxTreeFrame.jsp?emxSuiteDirectory=programcentral&objectId=52860.7714.4544.26571\" marginwidth=\"0\" marginheight=\"0\" frameborder=\"no\"/>";
+    strFrameInfo+="<frame name=\"hiddenTreeFrame\" noresize src=\"emxBlank.jsp\" scrolling=\"no\" marginheight=\"0\" marginwidth=\"0\" frameborder=\"0\"/>";
+    strFrameInfo+="</frameset>";
+}
+
+document.write(strFrameInfo);
+
+function refreshTree(){
+	var objTreeBarFrame = top.findFrame(top, "emxUITreeBar");
+    if(objTreeBarFrame != null && objTreeBarFrame.document != null){
+	var strUrl = objTreeBarFrame.document.location.href;
+	/*
+    * This parameter is added temporarily, to check whether the Tree Structure gets refreshed or not. Since it has been
+    * passed different treemenu from TeamCentral document summary page and the same menu is getting referred while refreshing the
+    * Tree Structure page. Due to that tree labels are not displaying properly only in this particular case. To resolve it
+    * temporarily we have added this fix. Proper fix will be given in future release.
+    */
+    if(strUrl.indexOf("treeRefreshMenu=refreshFalse") == -1)
+    {	
+    if(strUrl.indexOf("structureLoaded=")>-1){
+    	var structLoadParam = strUrl.substring(strUrl.indexOf("structureLoaded="),strUrl.length);
+    	structLoadParam = structLoadParam.substring(0,structLoadParam.indexOf("&")+1);
+    	strUrl = strUrl.replace(structLoadParam,"");
+    	}
+    objTreeBarFrame.document.location.href = strUrl;
+    }
+	}
+}
+</script></head>
+
+       
+
+
+<frameset rows="*,0,0" frameborder="no" framespacing="0"><frame name="content" src="emxTreeFrame.jsp?emxSuiteDirectory=programcentral&amp;objectId=52860.7714.4544.26571" marginwidth="0" marginheight="0" frameborder="no"><frame name="hiddenTreeFrame" noresize="" src="emxBlank.jsp" scrolling="no" marginheight="0" marginwidth="0" frameborder="0"></frameset>
+
+
+
+
+
+</html>
