@@ -89,8 +89,9 @@ async function main(): Promise<void> {
 
     // 5. Consulta as estruturas na API Matrix
     const mtxService = new MatrixService();
-    const metadadosApi =
-      await mtxService.getEstruturasSimplificadas([componentesTotvs[0]]);
+    const metadadosApi = await mtxService.getEstruturasSimplificadas([
+      componentesTotvs[0],
+    ]);
 
     // 6. Processa os 3 primeiros componentes do TOTVS
     // const limite = Math.min(3, componentesTotvs.length);
@@ -159,4 +160,31 @@ async function main(): Promise<void> {
   }
 }
 
-main();
+async function mainOffiline(): Promise<void> {
+  const browserManager = new BrowserManager();
+  const credenciais: credenciaisUsuario = {
+    user: env.USER,
+    password: env.PASSWORD,
+    domain: dominioTotvs.GSA,
+  };
+
+  try {
+    // 1. Inicializa o navegador
+    const context = await browserManager.start();
+
+    // 4. Inicializa o Matrix
+    const matrixRunner = new MatrixRunner(context, credenciais);
+
+    await matrixRunner.runOffiline(true);
+
+    // await matrixRunner.clicarAcoes();
+
+    console.log("[FINALIZADO] Processamento concluído.");
+  } catch (error) {
+    console.error("[ERRO] Falha na execução:", error);
+  } finally {
+    // await browserManager.close();
+  }
+}
+
+mainOffiline();

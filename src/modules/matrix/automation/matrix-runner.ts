@@ -40,6 +40,24 @@ export class MatrixRunner extends Runner {
     }
   }
 
+  async runOffiline(offline = false) {
+    if (offline) {
+      this.matrixContext = await this.context.newPage();
+
+      if (!this.matrixContext) {
+        throw new Error(
+          "[ERRO] Instância de matrixContext não foi inicializada",
+        );
+      }
+
+      await this.matrixContext.goto(
+        `file://${path.resolve("offline/pagina-completa.mhtml")}`,
+      );
+    }
+
+    // Inicialização normal do Matrix
+  }
+
   async clicarAcoes() {
     if (!this.matrixContext) {
       throw new Error("matrixContext não está criada!");
